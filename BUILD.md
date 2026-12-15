@@ -19,6 +19,13 @@ read-only preflight checks, an upstream smali downloader, the OTA and Samsung
 image extractors, metadata-aware unpacking helpers, and a direct donor staging
 tool. It does not silently download a different firmware to fill those gaps.
 
+The module-free candidate recipes `tools/build_audio_rom_candidate.sh` and
+`tools/build_live_candidate.sh` are recorded session examples (2026-12-15)
+with pinned manifests and hashes. They document a verified build sequence
+— input hash checks, SELinux label checks and erofs image generation with
+verification — but they are not a generic one-command builder. A new
+candidate needs its own build-inputs manifest.
+
 Use Linux with working xattr support. The onyx power RRO builder accepts
 ANDROID_HOME or ANDROID_SDK_ROOT on Linux and Windows. Its Linux tool lookup
 has source-level validation but has not been run end-to-end in the current

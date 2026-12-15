@@ -17,7 +17,7 @@
   },
   {
     "path": "BUILD.md",
-    "sha256": "86c6de1e3b201403600e626371e548936fe3721b6f8b176cd17cc8a8a88b9e5e"
+    "sha256": "f1aa86277f0941f0f3875ffa2ae5557dae7caf443f7e343ad2c421422e1902f3"
   },
   {
     "path": "CONTRIBUTING.md",
@@ -25,7 +25,7 @@
   },
   {
     "path": "KNOWN_ISSUES.md",
-    "sha256": "e65c329add5c1a3e8b9bcfb6c50c75a46dc9bb0bebbf10bf4b9dd4da8ee71143"
+    "sha256": "bf58d068b3ed53be7d158766ddfd0ab4ccd2d5c1b1b0ffe5e3d803b499bd76dc"
   },
   {
     "path": "LICENSE",
@@ -33,7 +33,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "5b509a00e57c8fb5f6ba6b603b05db446cd6fa00fb756e4e2f88ee7988396332"
+    "sha256": "8fdabae8ee9a63c804b6a6232a177a4410b3f7837139d0ad67e36fe60d529ec9"
   },
   {
     "path": "docs/AI_HANDOVER.md",
@@ -65,7 +65,7 @@
   },
   {
     "path": "docs/QESD_TR.md",
-    "sha256": "e948c88e8572adadd57d186e575ea8f24cbf96f615072aa46107cd84fbc92156"
+    "sha256": "e3a648562fdf2548a33a0efe40f7d8791ed8ccaa8713d40c7c1ff80bf982f996"
   },
   {
     "path": "docs/REPRODUCIBILITY_GAPS_TR.md",
@@ -73,7 +73,7 @@
   },
   {
     "path": "docs/TEST_MATRIX_TR.md",
-    "sha256": "3e14e3fc8b57ec3a47cfd7b35b082eec65508b4bb368aae8e1c2020d5249d5d1"
+    "sha256": "1d1bfdad9fc3ab00e40f93dc14a3096bcb64de4bab9767dae38397da4fe88f8a"
   },
   {
     "path": "docs/TROUBLESHOOTING_TR.md",
@@ -104,12 +104,20 @@
     "sha256": "fcaa2c500eb0f193199b7b4cc7667d40b9183445c45ad0815512108fe203ffb5"
   },
   {
+    "path": "tools/build_audio_rom_candidate.sh",
+    "sha256": "e01c13a7b481aad821169551d2e72187d81716f6af673f053c95bd299ec716e9"
+  },
+  {
     "path": "tools/build_audio_trial.py",
     "sha256": "348a7ad61cc17c49092e532724b7b676c93f85b77e3c6c68ae793e26998962ca"
   },
   {
     "path": "tools/build_dex_trial.py",
     "sha256": "505594d54332e8442a8bfd706e35a58cae946a1ffeb661fead7e678a993e8322"
+  },
+  {
+    "path": "tools/build_live_candidate.sh",
+    "sha256": "dd2ecca6bf825d4f3db268cea43299131ee22e4fd2fbde3b6b33c6bfde22b840"
   },
   {
     "path": "tools/debloat/product.txt",

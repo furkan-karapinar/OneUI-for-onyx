@@ -40,6 +40,11 @@ UID ile doğrudan kurmak çalışmaz. Genel imza kontrolleri gevşetilmedi.
    Bu yüzden servis yöneticisi yeniden başlatma yöntemi terk edildi.
 8. Modül kapatıldı ve normal Android açılışına dönüldü.
 
+Modülün açık olduğu normal açılışta init, QESD için yaklaşık yedi dakikada
+1.332 yeniden deneme satırı kaydetti. Kullanıcıya görünen işlev kaybı veya
+pil etkisi bu oturumda ölçülmedi. Bu nedenle sürekli arama döngüsünün
+sonlandırılması üretim hedefi olarak kaldı.
+
 ## Üretim için gerekenler
 
 - VINTF bildirimi servicemanager ilk okumasından önce imajda hazır olmalı.

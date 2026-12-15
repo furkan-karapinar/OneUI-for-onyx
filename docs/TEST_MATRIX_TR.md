@@ -16,7 +16,7 @@ geliştirme telefonuna aittir. Yeni imaj adayında yeniden uygulanmalıdır.
 | IMS | Tamamlanmadı | Operatör kaydı, gerçek VoLTE ve varsa Wi-Fi araması |
 | Kamera | Önizleme doğrulandı | Ön/arka fotoğraf, video, oynatma, flaş ve lens geçişleri |
 | Mikrofon | Örnek veri alındı | Kayıt kalitesi ve farklı uygulama yolları |
-| NFC | Hizmet ve önceki fiziksel tag testi geçti | Aç/kapa, yeniden açılış ve tag okuma |
+| NFC | Hizmet ve önceki fiziksel tag testi geçti; NFC ayar ekranı NfcAdapter null hatasıyla kapandı, tekrarlanabilir | Aç/kapa, yeniden açılış, tag okuma ve ayar ekranının çökmeden açılması |
 | DeX | Hareket/tıklama/kaydırma geçti | Oturum açma, sanal aygıt, çözünürlük ve uzun oturum |
 | Manuel parlaklık | Fiziksel test geçti | Düşük/orta/yüksek, uyku sonrası ve AOD dönüşü |
 | AOD | Saat ve uyanma geçti | Saat görünümü, uyanma ve parlaklık korunmalı |

@@ -52,7 +52,7 @@ Files named `trial` include experiments and cannot all be enabled together.
 | Bluetooth playback, reconnect and volume | Tested, long-duration coverage incomplete |
 | Wi-Fi and cellular internet | Tested after correcting restricted networking |
 | SIM contacts | SIM 2 provider readiness correction tested |
-| NFC | Service and earlier tag read tested |
+| NFC | Service and earlier tag read tested; the NFC settings screen crashed Settings with a null NfcAdapter (reproducible) |
 | Wireless DeX phone touchpad | Cursor, tap and two-finger scroll user-confirmed |
 | Manual brightness | Fixed through Xiaomi composer backlight property |
 | AOD and wake after brightness fix | User-confirmed |

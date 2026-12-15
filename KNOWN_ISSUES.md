@@ -44,3 +44,13 @@ Future builds need a reviewed default-permissions entry.
 QESD registration succeeded after restarting servicemanager with the added
 manifest visible. That restart left audio startup blocked, so it is not a
 supported installation or testing procedure. Normal boot restored the phone.
+While the trial module ran on a normal boot, init logged about 1332 QESD
+retry lines in roughly seven minutes. No user-visible function loss or
+battery effect was measured in that session; ending the service-search loop
+remains the production goal.
+
+Opening the NFC settings screen crashed Settings with a null NfcAdapter.
+The crash was reproducible in the 2026-12-15 session while the vendor NXP
+service was up and an earlier configuration had read physical tags. The
+Android NFC service path needs a dedicated integration attempt before a
+daily-driver candidate.
