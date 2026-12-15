@@ -33,7 +33,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "49080e6303c59066594aeec5e4ee13f822fa4b8a94b1c617f8740708bda4cd44"
+    "sha256": "ea6b609aa4f2cdd1517e0c4ede8431d8d0836a00c1bc189e7f4c3b43ee60de17"
   },
   {
     "path": "docs/AI_HANDOVER.md",
@@ -82,6 +82,14 @@
   {
     "path": "docs/firmware-lock.json",
     "sha256": "ea8043b668a817531c7c18f2c2ca80e65a14f55fdf133aa2e2f55c196123d5ac"
+  },
+  {
+    "path": "docs/img/battery-information.jpg",
+    "sha256": "f629442c8d1b96c54e4f3c19838e17b213146edea5d8bff6854b72bcbdab6fc1"
+  },
+  {
+    "path": "docs/img/software-information.jpg",
+    "sha256": "fb1b3d9801749da2a6f151a6d03fffbc26c16aea442e90ff3fa51c13fff4176b"
   },
   {
     "path": "docs/reference-inputs.json",

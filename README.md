@@ -72,6 +72,20 @@ The device test configuration intentionally disables file-based encryption and
 ADB authentication. It is unsuitable for sensitive personal data or exposed
 wireless debugging. These choices are not a recommended release configuration.
 
+## Device evidence
+
+Photos captured from the project device on 2026-12-15. The on-screen build
+identity matches the pinned donor table above. The visible SE for Android
+status is Permissive because of the test configuration; the patch sources in
+this repository are written for enforcing systems.
+
+![Software information on the project device](docs/img/software-information.jpg)
+![Battery information on the project device](docs/img/battery-information.jpg)
+
+Longer recordings — the AOD clock and wake demo and the One UI 8 Display
+settings with the working manual brightness slider — are attached to the
+[v0.1.0-snapshot release](https://github.com/furkan-karapinar/OneUI-for-onyx/releases/tag/v0.1.0-snapshot).
+
 ## Developer onboarding
 
 Start with the [documentation index](docs/INDEX.md). The detailed Turkish guide covers host setup, donor downloads, input hashes, staging, patching, image metadata, known gaps and device validation.
