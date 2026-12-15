@@ -1,5 +1,9 @@
 # OneUI-for-onyx
 
+![Source checks](https://github.com/furkan-karapinar/OneUI-for-onyx/actions/workflows/source-checks.yml/badge.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Status: development snapshot](https://img.shields.io/badge/Status-development%20snapshot-orange)](KNOWN_ISSUES.md)
+
 Experimental One UI 8 porting work for the **POCO F7 Global (onyx)**, using
 **Infinity X 3.12 / Android 16** as its device and vendor foundation.
 
