@@ -4,6 +4,27 @@ Keep test results and test gaps separate. Previous results in this table
 belong to the development phone. They must be re-applied on the new image
 candidate.
 
+## Status categories
+
+When reporting a result, use exactly one of these categories; a result
+without a category is not accepted:
+
+- Verified on physical device
+- Partially working
+- Working with workaround
+- Working but unsafe for release
+- Not working
+- Not tested
+- Regression risk
+- Not validated on a clean build
+
+Where possible also record: the tested artifact version, the test date,
+the method, expected and actual results, evidence (log or measurement) and
+known side effects. The development profile (SELinux Permissive, FBE and
+ADB authentication disabled) and the release profile are different;
+successes from the development profile require re-validation in the
+release profile.
+
 | Area | Previous result | Acceptance criteria on the new candidate |
 | --- | --- | --- |
 | Boot | Normal boots with test modules passed | Back-to-back normal boots, stable system_server and core services |

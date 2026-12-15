@@ -11,8 +11,9 @@ cd OneUI-for-onyx
 ## Suggested first request
 
 ```text
-Read AGENTS.md, docs/AI_HANDOVER.md, docs/firmware-lock.json,
-docs/HANDOVER.md and docs/REPRODUCIBILITY_GAPS.md.
+Read AGENTS.md, docs/OVERVIEW.md, docs/AI_HANDOVER.md,
+docs/firmware-lock.json, docs/HANDOVER.md and
+docs/REPRODUCIBILITY_GAPS.md.
 Inspect the source before making changes.
 Run the read-only preflight and developer-tool tests.
 List which pinned inputs I have and which generators are still missing.
@@ -60,15 +61,22 @@ An AI must not claim that all historical outputs can already be rebuilt.
 
 ## Navigation
 
+- docs/OVERVIEW.md is the visual project overview.
 - docs/GETTING_STARTED.md covers host software.
 - docs/INPUTS.md identifies donor files and paths.
 - docs/BUILD_PIPELINE.md describes local image work.
 - docs/REBUILD_ROADMAP.md orders the path to a bootable candidate.
 - docs/FLASHING.md records device installation and rollback.
 - docs/HANDOVER.md records architecture and tested behavior.
+- docs/SERVICES_CHAIN_RECOVERY.md tracks the services.jar punch list.
 - docs/QESD.md records the incomplete QESD experiment.
 - docs/TEST_MATRIX.md separates passed tests from validation gaps.
 - docs/REPRODUCIBILITY_GAPS.md lists the remaining generators.
+- docs/PORTING_METHODOLOGY.md and docs/PORTING_OTHER_OEMS.md are the
+  generalized-method documents; distinguish their theory from this
+  project's verified path.
+- docs/DEVELOPMENT_HISTORY.md and docs/FAILED_EXPERIMENTS.md preserve
+  the project's experience; do not re-derive closed findings.
 
 Automatic brightness and lock/fingerprint testing were deferred by the owner.
 Manual brightness, AOD and wake were verified. QESD is excluded from the

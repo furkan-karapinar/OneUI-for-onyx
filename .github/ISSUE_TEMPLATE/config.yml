@@ -1,0 +1,4 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or discussion
+    about: For open questions about the project or the porting method, open a documentation_improvement or oem_porting_experiment issue with the question label described in the body.

@@ -1,13 +1,28 @@
 # Guidance for AI-assisted development
 
-Read README.md, docs/AI_HANDOVER.md, docs/INPUTS.md and
+Read README.md, docs/OVERVIEW.md, docs/AI_HANDOVER.md, docs/INPUTS.md and
 docs/REPRODUCIBILITY_GAPS.md before planning a build.
 
-## Project identity
+## Project identity and vision
 
-This is a POCO F7 Global (onyx) One UI 8 port using Infinity X 3.12 Android 16.
-Use the exact development donor identities in docs/firmware-lock.json.
-Do not substitute the latest firmware or a different S23 variant.
+This is a POCO F7 Global (onyx) One UI 8 port using Infinity X 3.12
+Android 16. Its wider purpose is a documented, generalized OEM porting
+methodology: see docs/OVERVIEW.md, docs/PORTING_METHODOLOGY.md and
+docs/PORTING_OTHER_OEMS.md. Verified results, theory, failed experiments
+and open gaps are deliberately kept separate; preserve that separation in
+everything you write. Use the exact development donor identities in
+docs/firmware-lock.json. Do not substitute the latest firmware or a
+different S23 variant.
+
+## Documentation authority map
+
+When documents conflict, trust in this order: source code and manifests >
+firmware-lock.json / reference manifests > TEST_MATRIX / KNOWN_ISSUES >
+HANDOVER / OVERVIEW > methodology and guide documents. Every factual
+claim in new documentation should carry an evidence category (verified on
+physical device, verified from source code, documented historical result,
+theoretical, unknown, not tested). Do not upgrade an evidence category
+without new evidence.
 
 ## Working rules
 

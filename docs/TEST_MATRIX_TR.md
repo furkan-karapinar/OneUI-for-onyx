@@ -3,6 +3,26 @@
 Test sonucuyla test eksikliğini ayrı tutun. Bu tablodaki önceki sonuçlar
 geliştirme telefonuna aittir. Yeni imaj adayında yeniden uygulanmalıdır.
 
+## Durum kategorileri
+
+Bir sonucu raporlarken şu kategorilerden birini kullanın; kategori olmadan
+yeni sonuç kabul etmeyin:
+
+- Verified on physical device — cihazda doğrulandı
+- Partially working — kısmen çalışıyor
+- Working with workaround — geçici yöntemle çalışıyor
+- Working but unsafe for release — çalışıyor ancak release profiline uygun değil
+- Not working — çalışmıyor
+- Not tested — test edilmedi
+- Regression risk — gerileme olasılığı var
+- Not validated on a clean build — temiz derlemede doğrulanmadı
+
+Ayrıca mümkün olduğunda şunları kaydedin: test edilen artifact sürümü,
+test tarihi, yöntem, beklenen ve gerçek sonuç, kanıt (log/ölçüm) ve bilinen
+yan etkiler. Geliştirme profili (SELinux Permissive, FBE ve ADB kimlik
+doğrulaması kapalı) ile release profili ayrıdır; geliştirme profilindeki
+başarıyı release profiline taşımak için yeniden doğrulama gerekir.
+
 | Alan | Önceki sonuç | Yeni adayda kabul ölçütü |
 | --- | --- | --- |
 | Açılış | Test modülleriyle normal açılışlar geçti | Arka arkaya normal açılış, kararlı system_server ve temel servisler |

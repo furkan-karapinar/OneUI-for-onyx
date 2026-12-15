@@ -4,6 +4,34 @@
     "sha256": "d51df07ac67287fd6d080ab26940dc4a3f45fff022d4fe6c6dc195518054095d"
   },
   {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "sha256": "333e80b920b9c918784b1ff4654095229fede40b40641e11ff44fa404dad440c"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/config.yml",
+    "sha256": "6857b3460af00451c3e2eeaec39c159343e81f4f8957ed1d5259a3fcc342856d"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/device_adaptation.md",
+    "sha256": "73a798dbc987ef3381b3742c120d0328c9087c6fccfe316d037737da5e504b73"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/documentation_improvement.md",
+    "sha256": "08290c85a1709c290db179ac88f1659e6ff7e526ae7f3d47f5a703480b08f7c1"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/hal_compatibility.md",
+    "sha256": "f6cff8e0d9ea55f4bea93868666b933b54231a0cc2fc62ddc89a4f910663a350"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/oem_porting_experiment.md",
+    "sha256": "29f73070571ccefd6644b1a6788996fcfc19aa43c2cc7753f8c2a269465f8ff4"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/reproducibility_gap.md",
+    "sha256": "bfa86e0c504407e96adc29e576734d5b32c79e29d89422d6b5019871c638fb80"
+  },
+  {
     "path": ".github/workflows/source-checks.yml",
     "sha256": "4905781f968c1514b38ae8c1c30ee608cca3f510dfb688a8258af94af8db8652"
   },
@@ -13,15 +41,15 @@
   },
   {
     "path": "AGENTS.md",
-    "sha256": "c550606dabee34c47bdafde8e091f6590c5bdd9ac559a9308e06990c012c5a19"
+    "sha256": "bb0fb07eadd918598b359abb290459ff7d60300b2512e0e0af7f63c4178a7073"
   },
   {
     "path": "BUILD.md",
-    "sha256": "0c4bc382ab4c316aab9b11d5f81be25451b6cc88fc8c3e4108e639065a8d232e"
+    "sha256": "9ee7df6c1c48cbf5a0e9151397943c575bcf36a4fa5cf8e387640c2c7bf7c739"
   },
   {
     "path": "CONTRIBUTING.md",
-    "sha256": "002f8571d38446c6bba44c97532319ae237ff65eff515186539e7a70c5e4c3d2"
+    "sha256": "7d9d5ffbc293f726969fd860efeced0eb3bf2cfd3261332129a7f52e7e77863f"
   },
   {
     "path": "KNOWN_ISSUES.md",
@@ -33,11 +61,11 @@
   },
   {
     "path": "README.md",
-    "sha256": "577180978cd4194216e96074ac400bf4f95df2cc47cf6a18a41327fe601a7cde"
+    "sha256": "2f9b87f2b472c1422f9d55d2bdde37f8994ebc605a9de8bbf968228e36373f95"
   },
   {
     "path": "docs/AI_HANDOVER.md",
-    "sha256": "ee93446b49f162e0eb30ceefb4b69a185771ac49a439da2abbe9e76ca96a5fdd"
+    "sha256": "8a44a111cdb7839cb1d67de3abdb794e0dbc6a95613ba90ad4295b7169d99939"
   },
   {
     "path": "docs/BAKE_INPUTS.md",
@@ -52,6 +80,26 @@
     "sha256": "fd7b4125ea2943afdc0a94a84908dc499752116a8f1b208f9ca520d52444f14c"
   },
   {
+    "path": "docs/DEBUGGING_GUIDE.md",
+    "sha256": "bab9901b61a3e30d9240afae4ffc45c01c5ed25c23c9a429d66bf2be20430656"
+  },
+  {
+    "path": "docs/DEVELOPMENT_HISTORY.md",
+    "sha256": "a65349ebb58e5182d01675c866796b762e17617edff61a8850224617ba8cb41a"
+  },
+  {
+    "path": "docs/DONOR_SELECTION.md",
+    "sha256": "8e3bf5ac47cf56733f448b59d2d75488227163e31e977e6c4e2321f7d4d2a59b"
+  },
+  {
+    "path": "docs/FAILED_EXPERIMENTS.md",
+    "sha256": "f1bb70cf20d976371502d8c67070ba333314a3f29f59c640e5cfbeefcb974b71"
+  },
+  {
+    "path": "docs/FIRST_BOOT_GUIDE.md",
+    "sha256": "e7ec910e3df4ffe2c5fe8df900703b5c41bdd1d343b65159e5d0134e972e707b"
+  },
+  {
     "path": "docs/FLASHING.md",
     "sha256": "fc36c66ffa6341b1332f6e472bf4664307d4bdef0d2bf628f29f4cf3419c0f2b"
   },
@@ -64,6 +112,10 @@
     "sha256": "4115acf493a78c357c759fe998acb0d6f3abcaa59bc62f9f611a51ba48e07d6d"
   },
   {
+    "path": "docs/HAL_ADAPTATION.md",
+    "sha256": "59c2f2930346a252a9ca8ba4a0f53bc651ad8ee24e195e2b667df65b5f05e1ed"
+  },
+  {
     "path": "docs/HANDOVER.md",
     "sha256": "ea38de1c0746fb71df916b442d9aee19fa3d6755245d5ee564eb84abe7685e18"
   },
@@ -73,7 +125,7 @@
   },
   {
     "path": "docs/INDEX.md",
-    "sha256": "840ab74747c029c7ab93efc847f1488791488b56be6d89f27d1c073318359655"
+    "sha256": "f1f0b9e13d75f61abe34ccbaa8163ec4baf36adacd1f1fdc6bc91ef4b50136ca"
   },
   {
     "path": "docs/INPUTS.md",
@@ -86,6 +138,14 @@
   {
     "path": "docs/OVERVIEW.md",
     "sha256": "9f91eb0bdfb841dfa699d5daaaaadca4822636efbb90924274d10d3cb1b262e4"
+  },
+  {
+    "path": "docs/PORTING_METHODOLOGY.md",
+    "sha256": "1f0371817fba421d2c25ce1fc0f6f955f448d6639b53765e90b4f1599a368408"
+  },
+  {
+    "path": "docs/PORTING_OTHER_OEMS.md",
+    "sha256": "888915da7151ec68fac8402f20c5d37ed472df3efc9a12dea9dafbd0d8b273e6"
   },
   {
     "path": "docs/QESD.md",
@@ -113,11 +173,15 @@
   },
   {
     "path": "docs/TEST_MATRIX.md",
-    "sha256": "99fc3d456b46d19760aa6802f904600e7b109c9864fe890ce40912112d04deec"
+    "sha256": "b712719ad15ea4c5d20e177dd8446d6134519dc7e0fad9298eeaa253ef747cde"
   },
   {
     "path": "docs/TEST_MATRIX_TR.md",
-    "sha256": "1d1bfdad9fc3ab00e40f93dc14a3096bcb64de4bab9767dae38397da4fe88f8a"
+    "sha256": "0527ce7d76de991095bb98772a976de8550a6b2e810058c9c9a38745fc24b225"
+  },
+  {
+    "path": "docs/TOOLS_REFERENCE.md",
+    "sha256": "b25526cc1fa213e38e699d5ef602c7f5e657152f4d6bd706584e1440ae12e0e6"
   },
   {
     "path": "docs/TROUBLESHOOTING.md",

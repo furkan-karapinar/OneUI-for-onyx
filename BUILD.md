@@ -1,6 +1,8 @@
 # Build documentation
 
-Read the [developer documentation index](docs/INDEX.md) first.
+Read the [developer documentation index](docs/INDEX.md) first. The visual
+project overview is [docs/OVERVIEW.md](docs/OVERVIEW.md); the tool
+inventory is [docs/TOOLS_REFERENCE.md](docs/TOOLS_REFERENCE.md).
 
 - [Host setup and pinned tools](docs/GETTING_STARTED.md)
 - [Firmware inputs, download entry points and reference hashes](docs/INPUTS.md)
@@ -8,6 +10,9 @@ Read the [developer documentation index](docs/INDEX.md) first.
 - [From two firmwares to a bootable candidate](docs/REBUILD_ROADMAP.md)
 - [Installing a candidate and returning to the stock base](docs/FLASHING.md)
 - [Current architecture and tested device state](docs/HANDOVER.md)
+- [Generalized porting methodology](docs/PORTING_METHODOLOGY.md)
+- [HAL and service adaptation case studies](docs/HAL_ADAPTATION.md)
+- [Failure-class diagnosis playbook](docs/DEBUGGING_GUIDE.md)
 - [Missing generators](docs/REPRODUCIBILITY_GAPS.md)
 - [Device validation](docs/TEST_MATRIX.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
