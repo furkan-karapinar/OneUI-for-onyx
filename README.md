@@ -99,7 +99,7 @@ python -m pip install -r requirements.txt
 python tools/preflight.py tools
 ```
 
-The preflight command reports missing tools and does not contact a phone. Firmware download entry points are in [INPUTS_TR.md](docs/INPUTS_TR.md). Full rebuild limitations are explicitly listed in [REPRODUCIBILITY_GAPS_TR.md](docs/REPRODUCIBILITY_GAPS_TR.md).
+The preflight command reports missing tools and does not contact a phone. Firmware download entry points are in [INPUTS.md](docs/INPUTS.md). Full rebuild limitations are explicitly listed in [REPRODUCIBILITY_GAPS.md](docs/REPRODUCIBILITY_GAPS.md).
 
 ## Source layout
 

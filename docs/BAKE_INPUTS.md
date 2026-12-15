@@ -1,6 +1,6 @@
 # rom_bake.sh input declarations
 
-This list is generated from the public recipe. Conditional and historical experiments are included. It is an inventory, not a recommendation to enable every branch. See the profile discussion in BUILD_PIPELINE_TR.md.
+This list is generated from the public recipe. Conditional and historical experiments are included. It is an inventory, not a recommendation to enable every branch. See the profile discussion in BUILD_PIPELINE.md.
 
 | Recipe line | Operation | Stage input | Image-tree destination |
 | --- | --- | --- | --- |

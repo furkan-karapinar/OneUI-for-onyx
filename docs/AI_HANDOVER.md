@@ -12,7 +12,7 @@ cd OneUI-for-onyx
 
 ```text
 Read AGENTS.md, docs/AI_HANDOVER.md, docs/firmware-lock.json,
-docs/HANDOVER_TR.md and docs/REPRODUCIBILITY_GAPS_TR.md.
+docs/HANDOVER.md and docs/REPRODUCIBILITY_GAPS.md.
 Inspect the source before making changes.
 Run the read-only preflight and developer-tool tests.
 List which pinned inputs I have and which generators are still missing.
@@ -60,13 +60,13 @@ An AI must not claim that all historical outputs can already be rebuilt.
 
 ## Navigation
 
-- docs/GETTING_STARTED_TR.md covers host software.
-- docs/INPUTS_TR.md identifies donor files and paths.
-- docs/BUILD_PIPELINE_TR.md describes local image work.
-- docs/HANDOVER_TR.md records architecture and tested behavior.
-- docs/QESD_TR.md records the incomplete QESD experiment.
-- docs/TEST_MATRIX_TR.md separates passed tests from validation gaps.
-- docs/REPRODUCIBILITY_GAPS_TR.md lists the remaining generators.
+- docs/GETTING_STARTED.md covers host software.
+- docs/INPUTS.md identifies donor files and paths.
+- docs/BUILD_PIPELINE.md describes local image work.
+- docs/HANDOVER.md records architecture and tested behavior.
+- docs/QESD.md records the incomplete QESD experiment.
+- docs/TEST_MATRIX.md separates passed tests from validation gaps.
+- docs/REPRODUCIBILITY_GAPS.md lists the remaining generators.
 
 Automatic brightness and lock/fingerprint testing were deferred by the owner.
 Manual brightness, AOD and wake were verified. QESD is excluded from the

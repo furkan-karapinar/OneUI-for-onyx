@@ -2,13 +2,13 @@
 
 Read the [developer documentation index](docs/INDEX.md) first.
 
-- [Host setup and pinned tools](docs/GETTING_STARTED_TR.md)
-- [Firmware inputs, download entry points and reference hashes](docs/INPUTS_TR.md)
-- [Extraction, staging, patching and image packaging](docs/BUILD_PIPELINE_TR.md)
-- [Current architecture and tested device state](docs/HANDOVER_TR.md)
-- [Missing generators](docs/REPRODUCIBILITY_GAPS_TR.md)
-- [Device validation](docs/TEST_MATRIX_TR.md)
-- [Troubleshooting](docs/TROUBLESHOOTING_TR.md)
+- [Host setup and pinned tools](docs/GETTING_STARTED.md)
+- [Firmware inputs, download entry points and reference hashes](docs/INPUTS.md)
+- [Extraction, staging, patching and image packaging](docs/BUILD_PIPELINE.md)
+- [Current architecture and tested device state](docs/HANDOVER.md)
+- [Missing generators](docs/REPRODUCIBILITY_GAPS.md)
+- [Device validation](docs/TEST_MATRIX.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
 
 The detailed handover is in Turkish. Shell commands, file manifests and source
 paths can also be followed from the English index.

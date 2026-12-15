@@ -1,20 +1,21 @@
 # Developer documentation
 
-The detailed handover is currently written in Turkish. Commands, manifests and
-source paths are shared across both language entry points.
+Detailed handover documents are available in English. The original Turkish
+versions are kept in the same directory with a `_TR` suffix; commands, manifests
+and source paths are identical in both languages.
 
 | Document | Purpose |
 | --- | --- |
 | [AI_HANDOVER.md](AI_HANDOVER.md) | AI-assisted continuation and exact donor identities |
 | [firmware-lock.json](firmware-lock.json) | Original firmware archive names, metadata, download entry points and SHA-256 hashes |
-| [GETTING_STARTED_TR.md](GETTING_STARTED_TR.md) | Clone, host requirements, Linux/WSL, SDK/NDK and smali setup |
-| [INPUTS_TR.md](INPUTS_TR.md) | Download entry points, donor identities, exact filenames and file provenance |
-| [BUILD_PIPELINE_TR.md](BUILD_PIPELINE_TR.md) | Extraction, metadata, patching, packaging and verification |
-| [HANDOVER_TR.md](HANDOVER_TR.md) | Architecture and exact tested state |
-| [REPRODUCIBILITY_GAPS_TR.md](REPRODUCIBILITY_GAPS_TR.md) | Missing generators and work needed for a clean full rebuild |
-| [QESD_TR.md](QESD_TR.md) | QESD experiments, limitations and production work |
-| [TEST_MATRIX_TR.md](TEST_MATRIX_TR.md) | Device acceptance and issue-report requirements |
-| [TROUBLESHOOTING_TR.md](TROUBLESHOOTING_TR.md) | Diagnosing common environment and port failures |
+| [GETTING_STARTED.md](GETTING_STARTED.md) | Clone, host requirements, Linux/WSL, SDK/NDK and smali setup (TR: [GETTING_STARTED_TR.md](GETTING_STARTED_TR.md)) |
+| [INPUTS.md](INPUTS.md) | Download entry points, donor identities, exact filenames and file provenance (TR: [INPUTS_TR.md](INPUTS_TR.md)) |
+| [BUILD_PIPELINE.md](BUILD_PIPELINE.md) | Extraction, metadata, patching, packaging and verification (TR: [BUILD_PIPELINE_TR.md](BUILD_PIPELINE_TR.md)) |
+| [HANDOVER.md](HANDOVER.md) | Architecture and exact tested state (TR: [HANDOVER_TR.md](HANDOVER_TR.md)) |
+| [REPRODUCIBILITY_GAPS.md](REPRODUCIBILITY_GAPS.md) | Missing generators and work needed for a clean full rebuild (TR: [REPRODUCIBILITY_GAPS_TR.md](REPRODUCIBILITY_GAPS_TR.md)) |
+| [QESD.md](QESD.md) | QESD experiments, limitations and production work (TR: [QESD_TR.md](QESD_TR.md)) |
+| [TEST_MATRIX.md](TEST_MATRIX.md) | Device acceptance and issue-report requirements (TR: [TEST_MATRIX_TR.md](TEST_MATRIX_TR.md)) |
+| [TROUBLESHOOTING.md](TROUBLESHOOTING.md) | Diagnosing common environment and port failures (TR: [TROUBLESHOOTING_TR.md](TROUBLESHOOTING_TR.md)) |
 | [BAKE_INPUTS.md](BAKE_INPUTS.md) | Every direct staged input declared by the public bake recipe |
 | [reference-inputs.json](reference-inputs.json) | Nine observed reference image/artifact checksums |
 | [reference-stage-manifest.json](reference-stage-manifest.json) | Historical 212-file stage inventory |

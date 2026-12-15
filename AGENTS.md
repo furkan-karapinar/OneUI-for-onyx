@@ -1,7 +1,7 @@
 # Guidance for AI-assisted development
 
-Read README.md, docs/AI_HANDOVER.md, docs/INPUTS_TR.md and
-docs/REPRODUCIBILITY_GAPS_TR.md before planning a build.
+Read README.md, docs/AI_HANDOVER.md, docs/INPUTS.md and
+docs/REPRODUCIBILITY_GAPS.md before planning a build.
 
 ## Project identity
 
