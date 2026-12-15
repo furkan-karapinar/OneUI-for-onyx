@@ -44,4 +44,14 @@ class StagingTests(unittest.TestCase):
             self.assertIn("MISSING",result.stdout)
             self.assertIn("INCOMPLETE",result.stdout)
 
+    def test_firmware_archive_mismatch_is_reported(self):
+        import json
+        with tempfile.TemporaryDirectory() as temp:
+            item=json.loads((REPO/"docs/firmware-lock.json").read_text())["archives"][0]
+            (Path(temp)/item["archive"]).write_bytes(b"not the pinned firmware")
+            result=subprocess.run([sys.executable,str(REPO/"tools/preflight.py"),
+                "archives","--root",temp],capture_output=True,text=True)
+            self.assertEqual(result.returncode,1)
+            self.assertIn("HASH MISMATCH",result.stdout)
+
 if __name__=="__main__":unittest.main()

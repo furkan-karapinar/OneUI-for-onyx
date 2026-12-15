@@ -12,8 +12,12 @@
     "sha256": "e7b7fa6317d9be51c1fc437a51314b5f61cb46e34d32d371cfde34f045e13094"
   },
   {
+    "path": "AGENTS.md",
+    "sha256": "e2c8834881c9adb892ddda3ec294ae51d83afbc47e497b67a095d7fa114c6c04"
+  },
+  {
     "path": "BUILD.md",
-    "sha256": "cacacd49371c524db7170fdce719d5a0181905c7f7bad74c2b9b6135bee07727"
+    "sha256": "86c6de1e3b201403600e626371e548936fe3721b6f8b176cd17cc8a8a88b9e5e"
   },
   {
     "path": "CONTRIBUTING.md",
@@ -29,7 +33,11 @@
   },
   {
     "path": "README.md",
-    "sha256": "63e60b510ab59da829aa67cb7e1ae2f955a3c34f1aa7ec26ac3f5ec049596a1b"
+    "sha256": "5b509a00e57c8fb5f6ba6b603b05db446cd6fa00fb756e4e2f88ee7988396332"
+  },
+  {
+    "path": "docs/AI_HANDOVER.md",
+    "sha256": "6e5a83c882c8f1e98b3fcd13ad839d04dfce26759544d131efb5288d9d22ad26"
   },
   {
     "path": "docs/BAKE_INPUTS.md",
@@ -41,7 +49,7 @@
   },
   {
     "path": "docs/GETTING_STARTED_TR.md",
-    "sha256": "6c62782543c886e9d95552dd9fa71de0d95958a754de6c0002ae8831402f8234"
+    "sha256": "4115acf493a78c357c759fe998acb0d6f3abcaa59bc62f9f611a51ba48e07d6d"
   },
   {
     "path": "docs/HANDOVER_TR.md",
@@ -49,11 +57,11 @@
   },
   {
     "path": "docs/INDEX.md",
-    "sha256": "b9865be341ff2a5496a3cffbe54841e91ec53e94ccbb281d7f2a3e63b7a2c03b"
+    "sha256": "234307d7e83c88822aa79bd293c97508ca500e0bc74a5a482b8e98433334daec"
   },
   {
     "path": "docs/INPUTS_TR.md",
-    "sha256": "297a7c4e6ed10ec1deea1f2a95430069288a5d9116e8b7227e9d8c8a0ba14b73"
+    "sha256": "affe79e493d6ab1894c4793a55c0b8f76ee8d90afafb4ab9bcca4df71877df73"
   },
   {
     "path": "docs/QESD_TR.md",
@@ -61,7 +69,7 @@
   },
   {
     "path": "docs/REPRODUCIBILITY_GAPS_TR.md",
-    "sha256": "e23b79eb41f93ecda86e8f9394f4f908100fce3cd57053c3cfc8654c598d21f7"
+    "sha256": "798d6aa4880eedf7fb70db9eebd69af3417fb7262b1ba65fa2889568974af510"
   },
   {
     "path": "docs/TEST_MATRIX_TR.md",
@@ -70,6 +78,10 @@
   {
     "path": "docs/TROUBLESHOOTING_TR.md",
     "sha256": "2ef2c49ee3d9125b63fc64cdf542e04a7de95e186027e3429fbff40f4cf33150"
+  },
+  {
+    "path": "docs/firmware-lock.json",
+    "sha256": "ea8043b668a817531c7c18f2c2ca80e65a14f55fdf133aa2e2f55c196123d5ac"
   },
   {
     "path": "docs/reference-inputs.json",
@@ -85,7 +97,7 @@
   },
   {
     "path": "tests/test_developer_tools.py",
-    "sha256": "110bf67dd1bafede25c2f8eef1d6a365cf20d719a9e40bc6499cf3a09b200dcb"
+    "sha256": "75e27b7f384c95fbd63191b387ec6b18e3687704617464fcf70118d0cc3691e4"
   },
   {
     "path": "tools/ayiklama.txt",
@@ -237,7 +249,7 @@
   },
   {
     "path": "tools/preflight.py",
-    "sha256": "e5e1c86b89faf21999d9c35c18560cd2d939366f28bf31e23510674a4e63c31f"
+    "sha256": "b521992f7a01eae213e81a33a6ad25801e05b4fde8e106121cf0a7cb63b7846b"
   },
   {
     "path": "tools/qesd_bridge_trial/QesdBridge.java",

@@ -12,6 +12,9 @@ Bazı hazırlanmış ikili dosyaların tüm üretim adımları da henüz kurtar�
 [Dosya envanteri](INPUTS_TR.md) ve [eksik üreticiler](REPRODUCIBILITY_GAPS_TR.md)
 hangi noktada durulması gerektiğini açıklar.
 
+AI ile devam etmek için önce [AI_HANDOVER.md](AI_HANDOVER.md) belgesini ve
+[firmware-lock.json](firmware-lock.json) dosyasını okuyun.
+
 ## 1. Çalışma bilgisayarı
 
 Önerilen ortam Ubuntu 24.04 veya benzeri bir Linux dağıtımıdır. Windows üzerinde

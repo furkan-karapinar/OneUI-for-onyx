@@ -5,6 +5,8 @@ source paths are shared across both language entry points.
 
 | Document | Purpose |
 | --- | --- |
+| [AI_HANDOVER.md](AI_HANDOVER.md) | AI-assisted continuation and exact donor identities |
+| [firmware-lock.json](firmware-lock.json) | Original firmware archive names, metadata, download entry points and SHA-256 hashes |
 | [GETTING_STARTED_TR.md](GETTING_STARTED_TR.md) | Clone, host requirements, Linux/WSL, SDK/NDK and smali setup |
 | [INPUTS_TR.md](INPUTS_TR.md) | Download entry points, donor identities, exact filenames and file provenance |
 | [BUILD_PIPELINE_TR.md](BUILD_PIPELINE_TR.md) | Extraction, metadata, patching, packaging and verification |
@@ -45,8 +47,9 @@ modified APKs remain separate build tasks.
 ## Reproduction status
 
 The public source snapshot supports inspection and focused development.
-A clean, end-to-end build still has missing generators and unavailable pinned
-firmware download URLs. The manifests make those gaps auditable rather than
+A clean, end-to-end build still has missing generators. Pinned firmware
+identities, archive hashes and download entry points are now recorded in
+firmware-lock.json. The Samsung provider can require interactive downloading. The manifests make those gaps auditable rather than
 silently accepting a different donor.
 
 Do not represent this repository as a one-command reproducible or validated

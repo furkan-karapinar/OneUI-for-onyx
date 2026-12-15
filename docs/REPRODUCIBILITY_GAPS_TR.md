@@ -6,7 +6,7 @@ birebir üretemez. Aşağıdaki işler tamamlandıkça durumları değiştirin.
 
 | İş | Gerekli teslim |
 | --- | --- |
-| Donör arşivleri | Tam build kimliği, değişmez kaynak adresi veya edinme tarifi, arşiv ve çıkarılmış imaj hash'leri |
+| Donör arşivleri | Kimlikler ve arşiv hash'leri firmware-lock.json içinde artık mevcut. Yeni indirilen dosyaların bu hash'lerle eşleşmesi doğrulanmalı. Samsung için etkileşimsiz doğrudan ZIP URL'si yok. |
 | Son services zinciri | Stok girdiden son services.jar'a kadar patch sırası ve bayrakların manifesti |
 | ixaudio çalıştırıcısı | launch yardımcı kodu ve derleme komutu |
 | Ses istemci SO seti | Her SO'nun özgün kaynağı, yama yöntemi ve eşleşen hash seti |

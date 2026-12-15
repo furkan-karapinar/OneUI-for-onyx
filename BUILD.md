@@ -13,8 +13,8 @@ Read the [developer documentation index](docs/INDEX.md) first.
 The detailed handover is in Turkish. Shell commands, file manifests and source
 paths can also be followed from the English index.
 
-A clean full build is still incomplete. Some exact donor download URLs and
-native/APK generation recipes are unavailable. The repository now includes
+A clean full build is still incomplete. Some native/APK generation recipes are unavailable. Exact donor identities,
+archive hashes and download entry points are recorded in docs/firmware-lock.json. The repository now includes
 read-only preflight checks, an upstream smali downloader, the OTA and Samsung
 image extractors, metadata-aware unpacking helpers, and a direct donor staging
 tool. It does not silently download a different firmware to fill those gaps.

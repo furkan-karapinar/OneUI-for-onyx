@@ -3,6 +3,38 @@
 Experimental One UI 8 porting work for the **POCO F7 Global (onyx)**, using
 **Infinity X 3.12 / Android 16** as its device and vendor foundation.
 
+## Exact firmware used in development
+
+| Role | Version and identity |
+| --- | --- |
+| Target | POCO F7 Global, onyx |
+| Infinity X base | **3.12 / Android 16 / OFFICIAL GAPPS / 22 August 2026** |
+| Infinity X archive | Project_Infinity-X-3.12-onyx-22.08.2026-GAPPS-OFFICIAL.zip |
+| Samsung donor | **Galaxy S23 SM-S911B / One UI 8 / Android 16** |
+| Samsung region | **EUX (European Union)** |
+| Samsung AP/PDA | **S911BXXS9EZCI** |
+| Samsung CSC | **S911BOXM9EZCI**, OXM package |
+| Samsung archive | SAMFW.COM_SM-S911B_EUX_S911BXXS9EZCI_fac.zip |
+
+The archives and their SHA-256 checksums are pinned in
+[firmware-lock.json](docs/firmware-lock.json). Use these identities instead
+of selecting a moving "latest" release.
+
+Download entry points are the
+[exact Infinity X archive](https://sourceforge.net/projects/infinity-x/files/onyx/16/gapps/Project_Infinity-X-3.12-onyx-22.08.2026-GAPPS-OFFICIAL.zip/download)
+and the matching
+[Samsung EUX firmware page](https://samfw.com/firmware/SM-S911B/EUX/S911BXXS9EZCI).
+The Samsung link is a third-party distribution page, not a file hosted by
+this repository. Verify local archives against the lock file.
+
+## Continue with an AI assistant
+
+Yes. Clone this repository and start with [AI_HANDOVER.md](docs/AI_HANDOVER.md)
+and AGENTS.md. They identify the exact donors, current architecture, tested
+fixes, required inputs and unfinished generators.
+Focused development can resume immediately. A complete clean rebuild still
+requires the explicitly documented missing recipes.
+
 This repository shares source patches, diagnostic tools and reversible KernelSU
 experiments so other ROM developers can reproduce findings and continue the work.
 It does not contain Samsung firmware, Qualcomm binaries, ROM images, signing

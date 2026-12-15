@@ -3,7 +3,7 @@ import argparse, hashlib, importlib.util, json, os, platform, shutil, sys
 from pathlib import Path
 repo=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser(description=__doc__)
-p.add_argument("check",choices=("tools","inputs","stage"))
+p.add_argument("check",choices=("tools","inputs","stage","archives"))
 p.add_argument("--root",type=Path,default=repo)
 p.add_argument("--stage",type=Path)
 a=p.parse_args()
@@ -31,11 +31,14 @@ else:
         if not a.stage:p.error("--stage is required")
         entries=json.loads((repo/"docs/reference-stage-manifest.json").read_text())["files"]
         base=a.stage
+    elif a.check=="archives":
+        entries=json.loads((repo/"docs/firmware-lock.json").read_text())["archives"]
+        base=a.root
     else:
         entries=json.loads((repo/"docs/reference-inputs.json").read_text())["files"]
         base=a.root
     for entry in entries:
-        rel=entry["path"] if a.check=="stage" else entry["suggested_path"]
+        rel=entry["path"] if a.check=="stage" else entry["archive"] if a.check=="archives" else entry["suggested_path"]
         target=base/rel
         if not target.is_file():
             failures.append("MISSING "+rel)

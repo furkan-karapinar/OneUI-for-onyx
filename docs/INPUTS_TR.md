@@ -5,26 +5,52 @@
 | Girdi | Projede kullanılan kimlik | Nereden başlanır |
 | --- | --- | --- |
 | Xiaomi/Qualcomm altyapısı | POCO F7 Global, onyx, Infinity X 3.12, Android 16 | [Infinity X onyx indirme sayfası](https://projectinfinity-x.com/downloads/onyx) |
-| Samsung kullanıcı alanı | SM-S911B, One UI 8, S911BXXS9EZCI | Aynı model ve build'in yasal olarak edinilmiş firmware paketi |
+| Samsung kullanıcı alanı | SM-S911B EUX, One UI 8, S911BXXS9EZCI | Aşağıdaki tam paket kimliği ve indirme sayfası |
 | SDK ve NDK | API 36, Build Tools 36.0.0, NDK 28.2.13676358 | [Android Developers](https://developer.android.com/studio) |
 | Smali araçları | smali ve baksmali 2.5.2 | [Orijinal smali projesi](https://github.com/JesusFreke/smali) |
 | EROFS araçları | Metadata koruyan Linux derlemesi | Dağıtım paketi veya [erofs-utils kaynağı](https://github.com/erofs/erofs-utils) |
 
-Infinity X'in sayfası dinamik içerik sunuyor. Tam olarak bu çalışmada kullanılan
-3.12 onyx arşivinin kalıcı, doğrulanmış doğrudan indirme URL'si elde değil.
-Bir GSI veya başka cihazın 3.12 sürümü aynı girdi değildir.
-Resmi sayfada yalnızca yeni sürüm bulunuyorsa bunu eski dosyanın yerine
-sessizce kullanmayın.
+## Kesin arşivler
 
-Samsung donörünün tam arşivi için de doğrulanmış doğrudan URL kaydı yoktur.
-Bu kılavuz üçüncü taraf bir firmware aynasını doğrulanmış kaynak gibi sunmaz.
-Samsung Open Source portalı ile son kullanıcı firmware arşivini aynı şey
-olarak değerlendirmeyin. Başka bir S23 varyantını bu patcher'lara aynı
-dosyaymış gibi vermeyin.
+| Rol | Kullanılan dosya |
+| --- | --- |
+| Infinity X tabanı | Project_Infinity-X-3.12-onyx-22.08.2026-GAPPS-OFFICIAL.zip |
+| Samsung donörü | SAMFW.COM_SM-S911B_EUX_S911BXXS9EZCI_fac.zip |
 
-Bu iki eksik URL gerçek bir yeniden üretim boşluğudur. Katkı sağlayan kişi
-dosyayı temin ettiğinde kaynak URL'si, build kimliği, boyut ve SHA-256'yı
-birlikte kaydetmelidir. Arşivleri veya özel anahtarları Git'e eklemeyin.
+Samsung paketi Galaxy S23 SM-S911B için EUX Avrupa paketidir.
+AP/PDA S911BXXS9EZCI, CSC S911BOXM9EZCI ve CSC ailesi OXM'dir.
+Yerel arşivde AP ve CSC tar dosya adlarıyla doğrulandı.
+Kullanılan One UI sürümü 8, Android sürümü 16'dır.
+
+Infinity X tabanı onyx için 3.12 OFFICIAL GAPPS Android 16 sürümüdür.
+Arşiv tarihi 22 Ağustos 2026'dır. Build-property kaydında
+BP4A.251205.006, incremental 1787418908 ve güvenlik yaması
+2026-08-01 bulunur. "En son Android 16" yerine bu sabit kimliği kullanın.
+
+İndirme girişleri
+
+- [Infinity X tam arşiv](https://sourceforge.net/projects/infinity-x/files/onyx/16/gapps/Project_Infinity-X-3.12-onyx-22.08.2026-GAPPS-OFFICIAL.zip/download)
+- [Infinity X Android 16 onyx dosya listesi](https://sourceforge.net/projects/infinity-x/files/onyx/16/gapps/)
+- [Samsung SM-S911B EUX S911BXXS9EZCI sayfası](https://samfw.com/firmware/SM-S911B/EUX/S911BXXS9EZCI)
+
+Samsung bağlantısı üçüncü taraf dağıtım sayfasıdır.
+Doğrudan ZIP bağlantısı kaydedilmedi. Site etkileşimli indirme isteyebilir.
+Depo bu firmware dosyalarını barındırmaz.
+Samsung Open Source portalını son kullanıcı firmware arşiviyle
+aynı şey olarak değerlendirmeyin.
+
+[firmware-lock.json](firmware-lock.json) özgün yerel ZIP dosyalarının
+boyut ve SHA-256 değerlerini içerir.
+İndirme sayfasının aynı dosya adını göstermesi hash eşitliğini kanıtlamaz.
+İndirdikten sonra dosyaları local/downloads altında belirtilen adlarıyla tutun.
+
+```sh
+python tools/preflight.py archives --root local/downloads
+```
+
+Bu komut hiçbir firmware'i çalıştırmaz, çıkartmaz veya telefona yazmaz.
+Eksik ya da hash'i farklı arşivi bildirir.
+Açılan imajları da daha sonra reference-inputs.json ile ayrı doğrulayın.
 
 ## Yerel klasör düzeni
 

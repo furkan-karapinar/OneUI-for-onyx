@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "note": "Pinned development archives. Hashes were computed from original local ZIP files. Download entry points were located separately and remote file bytes have not been compared.",
+  "archives": [
+    {
+      "role": "oneui-donor",
+      "archive": "SAMFW.COM_SM-S911B_EUX_S911BXXS9EZCI_fac.zip",
+      "bytes": 14920952197,
+      "sha256": "40bf2decd7fb15b0bf346e138b065ac6bc775ca3e290a11220dfa72343f61a24",
+      "metadata": {
+        "device": "Samsung Galaxy S23",
+        "model": "SM-S911B",
+        "android": "16",
+        "oneui": "8",
+        "region_code": "EUX",
+        "region_description": "Europe (EUX package identification)",
+        "pda": "S911BXXS9EZCI",
+        "csc": "S911BOXM9EZCI",
+        "csc_family": "OXM",
+        "build_id": "BP2A.250605.031.A3"
+      },
+      "direct_download_url": null,
+      "provenance": "Archive filename and local archive contents/build properties. Hash computed from the original local archive.",
+      "download_page": "https://samfw.com/firmware/SM-S911B/EUX/S911BXXS9EZCI",
+      "provider_note": "Third-party firmware distribution page matching the original local package. It can require an interactive download. No direct archive URL is recorded."
+    },
+    {
+      "role": "infinity-base",
+      "archive": "Project_Infinity-X-3.12-onyx-22.08.2026-GAPPS-OFFICIAL.zip",
+      "bytes": 4157270468,
+      "sha256": "957a8c551ca7bfd1b956f2fd6c36dac43ac03fc85ee6a40d031e8dce59b44379",
+      "metadata": {
+        "device": "POCO F7",
+        "codename": "onyx",
+        "android": "16",
+        "version": "3.12",
+        "flavor": "GAPPS",
+        "channel": "OFFICIAL",
+        "build_date": "2026-08-22",
+        "build_id": "BP4A.251205.006",
+        "incremental": "1787418908",
+        "security_patch": "2026-08-01"
+      },
+      "direct_download_url": "https://sourceforge.net/projects/infinity-x/files/onyx/16/gapps/Project_Infinity-X-3.12-onyx-22.08.2026-GAPPS-OFFICIAL.zip/download",
+      "provenance": "Archive filename and local archive contents/build properties. Hash computed from the original local archive.",
+      "download_page": "https://sourceforge.net/projects/infinity-x/files/onyx/16/gapps/"
+    }
+  ]
+}
