@@ -15,6 +15,7 @@ and source paths are identical in both languages.
 | [FLASHING.md](FLASHING.md) | Installing a candidate on the device and returning to the stock base |
 | [HANDOVER.md](HANDOVER.md) | Architecture and exact tested state (TR: [HANDOVER_TR.md](HANDOVER_TR.md)) |
 | [REPRODUCIBILITY_GAPS.md](REPRODUCIBILITY_GAPS.md) | Missing generators and work needed for a clean full rebuild (TR: [REPRODUCIBILITY_GAPS_TR.md](REPRODUCIBILITY_GAPS_TR.md)) |
+| [SERVICES_CHAIN_RECOVERY.md](SERVICES_CHAIN_RECOVERY.md) | Reverse-engineering status and punch list for the services.jar chain |
 | [QESD.md](QESD.md) | QESD experiments, limitations and production work (TR: [QESD_TR.md](QESD_TR.md)) |
 | [TEST_MATRIX.md](TEST_MATRIX.md) | Device acceptance and issue-report requirements (TR: [TEST_MATRIX_TR.md](TEST_MATRIX_TR.md)) |
 | [TROUBLESHOOTING.md](TROUBLESHOOTING.md) | Diagnosing common environment and port failures (TR: [TROUBLESHOOTING_TR.md](TROUBLESHOOTING_TR.md)) |

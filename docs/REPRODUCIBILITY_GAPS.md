@@ -8,7 +8,7 @@ each item below as the work is completed.
 | Task | Required deliverable |
 | --- | --- |
 | Donor archives | Identities and archive hashes are now present in firmware-lock.json. Newly downloaded files must be verified against these hashes. There is no unattended direct ZIP URL for Samsung. |
-| Final services chain | Manifest of the patch order and flags from stock input to the final services.jar |
+| Final services chain | The 26-step chain (`xmos/patch_services.py`), the knox patcher and the companion patchers are published. A reverse-engineering pass over the preserved stock and final jars classified the residual historical edits into a punch list in [SERVICES_CHAIN_RECOVERY.md](SERVICES_CHAIN_RECOVERY.md). Remaining work: scripted recovery of the listed files, then a verified stock-to-final chain run. |
 | ixaudio runner | Launch helper code and build command |
 | Audio client SO set | Original source of each SO, patch method, and matching hash set |
 | SecSettings | Source of smali/resource changes, APK packaging, and required signature-block operations |

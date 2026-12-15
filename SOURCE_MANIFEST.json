@@ -73,7 +73,7 @@
   },
   {
     "path": "docs/INDEX.md",
-    "sha256": "51606286397166942c411c0036b44a32f04428cda7ebe6e72718431594386d82"
+    "sha256": "17824b9d3e3258cf62af4a8f92e9546729203bc3cff2a4d09cb836cab079092d"
   },
   {
     "path": "docs/INPUTS.md",
@@ -93,15 +93,19 @@
   },
   {
     "path": "docs/REBUILD_ROADMAP.md",
-    "sha256": "50a6c66402a217c14e0155811a4a045c3cee85b877b4d2736cfb5af2008a0b76"
+    "sha256": "385aa58012a936613e9a1d585e386fc1c54ee3b45f2e0d56ea49ea075bbeb771"
   },
   {
     "path": "docs/REPRODUCIBILITY_GAPS.md",
-    "sha256": "f64d2adbe9aa9080f12d45fcb18a83bf447b5412f8f6e52e82482715b940adbb"
+    "sha256": "1112c8272c091530af0243d86334d933a69155b32dcd127b673990858db56b74"
   },
   {
     "path": "docs/REPRODUCIBILITY_GAPS_TR.md",
     "sha256": "798d6aa4880eedf7fb70db9eebd69af3417fb7262b1ba65fa2889568974af510"
+  },
+  {
+    "path": "docs/SERVICES_CHAIN_RECOVERY.md",
+    "sha256": "12d70a86e84a3dccd7920611a313c5ca25e65f1776a2ffac3508cc152f96d227"
   },
   {
     "path": "docs/TEST_MATRIX.md",

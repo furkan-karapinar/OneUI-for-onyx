@@ -105,7 +105,9 @@ rollback path:
 2. Take the last-known-good manifests (`reference-stage-manifest.json`,
    `reference-inputs.json`, the release `SHA256SUMS`) as the target
    inventory, and close the generators in the order above, starting with
-   the services chain because most validated behavior depends on it.
+   the services chain because most validated behavior depends on it. The
+   services chain has its own recovery status and punch list in
+   [SERVICES_CHAIN_RECOVERY.md](SERVICES_CHAIN_RECOVERY.md).
 3. After each generator: record input model/build, tool versions, output
    hash, the validation device and functions, and the rollback method.
 4. Bake a candidate only when a complete, hash-verified stage exists;
