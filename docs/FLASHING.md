@@ -1,5 +1,22 @@
 # Flashing a candidate and returning to the stock base
 
+## Prerequisites
+
+This procedure assumes a device that is already prepared as the project
+baseline:
+
+1. An **unlocked bootloader**. On a stock Xiaomi/POCO device, unlock the
+   bootloader through the manufacturer's official process first. This
+   project never relocks a bootloader and never modifies the boot chain.
+2. **Infinity X 3.12 (onyx, Android 16) installed** as the working base,
+   including its recovery. If the device still runs the stock OS, follow
+   the official Infinity X onyx installation guide first, boot it once,
+   and only then continue here.
+3. **Root access with KernelSU** patched into the current `init_boot`
+   image, so the read-only backup commands below can run.
+4. The active slot must be the one you back up and overwrite consistently
+   (the project device used `_b`).
+
 This document records how candidate images produced by this repository were
 installed on the project device (POCO F7 Global, onyx, running Infinity X
 3.12 with KernelSU on `init_boot_b`, active slot `_b`) and how the device was

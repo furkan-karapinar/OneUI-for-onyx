@@ -47,6 +47,19 @@ keys, personal device logs or chat history.
 **This is a development project. A daily-driver release has not been validated.**
 Files named `trial` include experiments and cannot all be enabled together.
 
+## What a clone gives you today
+
+The repository shares the complete toolchain and the sources of many
+individual fixes, but it cannot yet rebuild the complete last-known-good
+image set: a naive bake from the two donor firmwares produces an
+incomplete candidate that should not be booted. The ordered work needed
+to reach a bootable candidate is in
+[REBUILD_ROADMAP.md](docs/REBUILD_ROADMAP.md), and the missing generators
+are listed in [REPRODUCIBILITY_GAPS.md](docs/REPRODUCIBILITY_GAPS.md).
+Until those generators are closed, expect to continue the project by
+reproducing pipeline stages and developing individual fixes — not by
+flashing a finished ROM.
+
 ## Current device validation
 
 | Area | Result |
