@@ -33,7 +33,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "e647cb63fca3ffc8f65a16011881ddcc3334d5e924cc6feaf642002d609382ef"
+    "sha256": "413833cb60ffb28b602234907612030db562513b262f37989ac5a5abb3460a69"
   },
   {
     "path": "docs/AI_HANDOVER.md",
@@ -65,11 +65,11 @@
   },
   {
     "path": "docs/HANDOVER.md",
-    "sha256": "5ca6310cb423ffe26ca32d1f78650b53ea67381c840f1b2012436293cf8d57be"
+    "sha256": "ea38de1c0746fb71df916b442d9aee19fa3d6755245d5ee564eb84abe7685e18"
   },
   {
     "path": "docs/HANDOVER_TR.md",
-    "sha256": "2bd7329a7026724a0ddf1386c5114b28ca9ec41fb2260b899b71f9f6b5aeb9f4"
+    "sha256": "f95f5fba8013497c6e36f497f5e8e985cd87a1a43577c5b085f9198ab39f9c43"
   },
   {
     "path": "docs/INDEX.md",

@@ -1,5 +1,26 @@
 # Projeyi kaldığı yerden devralma
 
+## Çalışma yöntemi
+
+Port, Samsung One UI 8 kullanıcı alanını Infinity X 3.12 cihaz ve vendor
+ağacına ekler. Infinity X çekirdeği, vendor tarafı, boot zinciri, recovery
+ve modem/RIL yerinde kalır. Port, üç kullanıcı bölümünü (`system`,
+`system_ext`, `product`) uyarlanmış Samsung içeriğiyle değiştirir, eşleşen
+istemci kitaplıklarını ve küçük bir özellik seti ekler ve SELinux enforcing
+hedefini kapatma değil koruma olarak tutar.
+
+Proje geçmişinde iki çalışma aşaması vardır:
+
+1. **ROM aşaması (güncel).** Yamalı içerik çevrimdışı üretilen EROFS
+   imajlarına pişirilir ve dinamik bölümlere fastbootd ile yazılır.
+   Çalışma anı denemeleri ayrı KernelSU destek modülleri taşır; modülsüz
+   aday düzeltmeleri doğrudan imajlara gömer.
+2. **Takeover aşaması (tarihsel).** One UI, çalışan Infinity X sunucusunun
+   üstünde, cihazın kendi veri bölümünden aşamalandırılıyordu; bu hızlı
+   iterasyon ve düz reboot ile geri dönüş sağladı. Betikleri özel çalışma
+   kopyasındadır ve bu depoda yer almaz; o aşamada kanıtlanan düzeltmeler
+   yama kaynaklarına ve ROM aşamasına işlendi.
+
 ## Mimari
 
 | Katman | Kullanılan taraf | Uyarlama yaklaşımı |

@@ -5,7 +5,12 @@
 [![Status: development snapshot](https://img.shields.io/badge/Status-development%20snapshot-orange)](KNOWN_ISSUES.md)
 
 Experimental One UI 8 porting work for the **POCO F7 Global (onyx)**, using
-**Infinity X 3.12 / Android 16** as its device and vendor foundation.
+**Infinity X 3.12 / Android 16** as its device and vendor foundation. The
+method: the Samsung One UI 8 userland is grafted onto the Infinity X device
+and vendor tree — the kernel, vendor, boot chain, recovery and modem/RIL
+stay stock Infinity X, while three user partitions carry the adapted
+Samsung content. See [docs/HANDOVER.md](docs/HANDOVER.md) for the operating
+method and architecture.
 
 ## Exact firmware used in development
 

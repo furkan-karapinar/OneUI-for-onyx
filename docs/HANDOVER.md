@@ -1,5 +1,29 @@
 # Architecture and tested device state
 
+## Operating method
+
+The port grafts the Samsung One UI 8 userland onto the Infinity X 3.12
+device and vendor tree. The Infinity X kernel, vendor, boot chain,
+recovery and modem/RIL stay in place. The port replaces three user
+partitions (`system`, `system_ext`, `product`) with adapted Samsung
+content, adds matching client-side libraries and a small set of
+properties, and treats SELinux enforcing as the design goal rather than
+disabling it.
+
+Two operating stages exist in the project history:
+
+1. **ROM stage (current).** Patched content is baked into offline-built
+   EROFS images and written to the dynamic partitions with fastbootd.
+   Runtime experiments are carried by separate KernelSU support modules;
+   the module-free candidate bakes the fixes directly into the images.
+   See [REBUILD_ROADMAP.md](REBUILD_ROADMAP.md) and [FLASHING.md](FLASHING.md).
+2. **Takeover stage (historical).** One UI was staged over a running
+   Infinity X host from the device's own data partition, which made
+   iteration fast and rollback a plain reboot. Its scripts are private
+   working-copy content and are not part of this repository; the fixes
+   proven in that stage were folded into the patch sources and the ROM
+   stage.
+
 ## Architecture
 
 | Layer | Used source | Adaptation approach |
