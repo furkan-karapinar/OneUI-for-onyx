@@ -6,6 +6,7 @@ and source paths are identical in both languages.
 
 | Document | Purpose |
 | --- | --- |
+| [OVERVIEW.md](OVERVIEW.md) | Visual project overview: what it is, what it needs, how it works (Mermaid diagrams) |
 | [AI_HANDOVER.md](AI_HANDOVER.md) | AI-assisted continuation and exact donor identities |
 | [firmware-lock.json](firmware-lock.json) | Original firmware archive names, metadata, download entry points and SHA-256 hashes |
 | [GETTING_STARTED.md](GETTING_STARTED.md) | Clone, host requirements, Linux/WSL, SDK/NDK and smali setup (TR: [GETTING_STARTED_TR.md](GETTING_STARTED_TR.md)) |
