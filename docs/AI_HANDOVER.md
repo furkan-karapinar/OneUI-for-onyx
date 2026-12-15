@@ -63,6 +63,8 @@ An AI must not claim that all historical outputs can already be rebuilt.
 - docs/GETTING_STARTED.md covers host software.
 - docs/INPUTS.md identifies donor files and paths.
 - docs/BUILD_PIPELINE.md describes local image work.
+- docs/REBUILD_ROADMAP.md orders the path to a bootable candidate.
+- docs/FLASHING.md records device installation and rollback.
 - docs/HANDOVER.md records architecture and tested behavior.
 - docs/QESD.md records the incomplete QESD experiment.
 - docs/TEST_MATRIX.md separates passed tests from validation gaps.

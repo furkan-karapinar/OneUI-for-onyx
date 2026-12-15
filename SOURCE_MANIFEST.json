@@ -17,7 +17,7 @@
   },
   {
     "path": "BUILD.md",
-    "sha256": "4dd054c0563b61b69b4fac2faa8a415690717002f36d6abaf59d0c9022bc3b89"
+    "sha256": "0c4bc382ab4c316aab9b11d5f81be25451b6cc88fc8c3e4108e639065a8d232e"
   },
   {
     "path": "CONTRIBUTING.md",
@@ -33,11 +33,11 @@
   },
   {
     "path": "README.md",
-    "sha256": "e976cae0059fa20d5a459fdbd48dd8001de07970d67c02f539607f7f0ae2ffa6"
+    "sha256": "c7105cbb446672acce1891b75a4b03f61da3dddd0bb6a17a428a01e0b361d58c"
   },
   {
     "path": "docs/AI_HANDOVER.md",
-    "sha256": "55e29e4af6efce4976f1a7fcaec2da7db629fadf6bab777245afb0c180f26105"
+    "sha256": "ee93446b49f162e0eb30ceefb4b69a185771ac49a439da2abbe9e76ca96a5fdd"
   },
   {
     "path": "docs/BAKE_INPUTS.md",
@@ -50,6 +50,10 @@
   {
     "path": "docs/BUILD_PIPELINE_TR.md",
     "sha256": "fd7b4125ea2943afdc0a94a84908dc499752116a8f1b208f9ca520d52444f14c"
+  },
+  {
+    "path": "docs/FLASHING.md",
+    "sha256": "c45353ef5defc475084f88be63cf2befbe837a7a8531633eb73f3605dfede27d"
   },
   {
     "path": "docs/GETTING_STARTED.md",
@@ -69,7 +73,7 @@
   },
   {
     "path": "docs/INDEX.md",
-    "sha256": "741a21512d23643b3f2b97428e3dcc3251fa8dcaca811cf202ddd42c4dd5ee8a"
+    "sha256": "51606286397166942c411c0036b44a32f04428cda7ebe6e72718431594386d82"
   },
   {
     "path": "docs/INPUTS.md",
@@ -86,6 +90,10 @@
   {
     "path": "docs/QESD_TR.md",
     "sha256": "e3a648562fdf2548a33a0efe40f7d8791ed8ccaa8713d40c7c1ff80bf982f996"
+  },
+  {
+    "path": "docs/REBUILD_ROADMAP.md",
+    "sha256": "50a6c66402a217c14e0155811a4a045c3cee85b877b4d2736cfb5af2008a0b76"
   },
   {
     "path": "docs/REPRODUCIBILITY_GAPS.md",

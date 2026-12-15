@@ -88,7 +88,10 @@ settings with the working manual brightness slider — are attached to the
 
 ## Developer onboarding
 
-Start with the [documentation index](docs/INDEX.md). The detailed Turkish guide covers host setup, donor downloads, input hashes, staging, patching, image metadata, known gaps and device validation.
+Start with the [documentation index](docs/INDEX.md). The roadmap from the
+two firmware archives to a bootable candidate is in
+[REBUILD_ROADMAP.md](docs/REBUILD_ROADMAP.md); device installation and
+rollback are recorded in [FLASHING.md](docs/FLASHING.md).
 
 Quick local checks
 

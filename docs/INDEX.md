@@ -11,6 +11,8 @@ and source paths are identical in both languages.
 | [GETTING_STARTED.md](GETTING_STARTED.md) | Clone, host requirements, Linux/WSL, SDK/NDK and smali setup (TR: [GETTING_STARTED_TR.md](GETTING_STARTED_TR.md)) |
 | [INPUTS.md](INPUTS.md) | Download entry points, donor identities, exact filenames and file provenance (TR: [INPUTS_TR.md](INPUTS_TR.md)) |
 | [BUILD_PIPELINE.md](BUILD_PIPELINE.md) | Extraction, metadata, patching, packaging and verification (TR: [BUILD_PIPELINE_TR.md](BUILD_PIPELINE_TR.md)) |
+| [REBUILD_ROADMAP.md](REBUILD_ROADMAP.md) | Ordered path from the two firmware archives to a bootable candidate, and what still blocks it |
+| [FLASHING.md](FLASHING.md) | Installing a candidate on the device and returning to the stock base |
 | [HANDOVER.md](HANDOVER.md) | Architecture and exact tested state (TR: [HANDOVER_TR.md](HANDOVER_TR.md)) |
 | [REPRODUCIBILITY_GAPS.md](REPRODUCIBILITY_GAPS.md) | Missing generators and work needed for a clean full rebuild (TR: [REPRODUCIBILITY_GAPS_TR.md](REPRODUCIBILITY_GAPS_TR.md)) |
 | [QESD.md](QESD.md) | QESD experiments, limitations and production work (TR: [QESD_TR.md](QESD_TR.md)) |

@@ -5,13 +5,16 @@ Read the [developer documentation index](docs/INDEX.md) first.
 - [Host setup and pinned tools](docs/GETTING_STARTED.md)
 - [Firmware inputs, download entry points and reference hashes](docs/INPUTS.md)
 - [Extraction, staging, patching and image packaging](docs/BUILD_PIPELINE.md)
+- [From two firmwares to a bootable candidate](docs/REBUILD_ROADMAP.md)
+- [Installing a candidate and returning to the stock base](docs/FLASHING.md)
 - [Current architecture and tested device state](docs/HANDOVER.md)
 - [Missing generators](docs/REPRODUCIBILITY_GAPS.md)
 - [Device validation](docs/TEST_MATRIX.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 
-The detailed handover is in Turkish. Shell commands, file manifests and source
-paths can also be followed from the English index.
+Detailed handover documents are in English; the original Turkish versions
+are kept alongside them with a `_TR` suffix. Shell commands, file manifests
+and source paths are identical in both languages.
 
 A clean full build is still incomplete. Some native/APK generation recipes are unavailable. Exact donor identities,
 archive hashes and download entry points are recorded in docs/firmware-lock.json. The repository now includes
