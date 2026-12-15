@@ -1,0 +1,4 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.xmos.overlay.nfc">
+    <overlay android:targetPackage="com.android.nfc" android:targetName="NfcCustomization" android:isStatic="true" android:priority="900"/>
+    <application android:hasCode="false"/>
+</manifest>

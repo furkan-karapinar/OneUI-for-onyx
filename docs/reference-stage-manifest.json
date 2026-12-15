@@ -1,0 +1,1277 @@
+{
+  "note": "Historical stage-reconciled snapshot. Not a complete build recipe. Latest runtime deltas are documented separately.",
+  "files": [
+    {
+      "path": "framework_patched.jar",
+      "bytes": 52342789,
+      "sha256": "b80e77ecb6c3883d29fd62447cf3c031eaadd2f3852a76b7941d73e857fa3cda",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "guest_task_profiles.json",
+      "bytes": 21179,
+      "sha256": "f04cf10cd087d911f7799cf79f17a27823ad9f760ed683e8cfcd1edd45f0b91b",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "host/list.txt",
+      "bytes": 697,
+      "sha256": "362e1f2b84d5feb86ca196037a64add4e3703e379c8b12205d83efe6faf9d72d",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "host/product/etc/permissions/ims_ext_common.xml",
+      "bytes": 1675,
+      "sha256": "2d0231984a8b68c24f312f5b3ee227354e5cc706371476eff5cf67d892e8c3c0",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "host/product/framework/ims-ext-common.jar",
+      "bytes": 192442,
+      "sha256": "6f40268544cfe2b943442799034c0126e7a047f218a0a76f184101e8ad311a6a",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "host/system_ext/etc/permissions/qti_telephony_hidl_wrapper.xml",
+      "bytes": 1704,
+      "sha256": "9c77a1f474bec0104854e92fcbeef3b03640cb2491bd5bb3355c937a41e0c0ce",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "host/system_ext/etc/permissions/qti_telephony_utils.xml",
+      "bytes": 1688,
+      "sha256": "e7d6f08e08a293c14c5f810ae3cd3c36ab1ef798605de663617476bb90b424ac",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "host/system_ext/framework/qti-telephony-hidl-wrapper.jar",
+      "bytes": 27374,
+      "sha256": "4036e87b92604ed85c878fceb9f8d1b0edd9414e19aabedc2c1ad1045fb37fd5",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "host/system_ext/framework/qti-telephony-utils.jar",
+      "bytes": 47374,
+      "sha256": "dae4a9daf42c446f422a45c33950aa30a5b4223a618726dcdf220baaa1d58508",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "host/system_ext/lib64/libimscamera_jni.so",
+      "bytes": 52488,
+      "sha256": "9ed2022d5859866a7172f3d448043fa2b27b371151b061073cd5c59435575573",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "host/system_ext/lib64/libimsmedia_jni.so",
+      "bytes": 71280,
+      "sha256": "5982c4b6ba79b2804f4824c6d8331d71bcede188daf1292b64a5ad891e45d300",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "host/system_ext/priv-app/ims/ims.apk",
+      "bytes": 1594635,
+      "sha256": "26a21c2d9db284cd76671eb17b1793ed12d0f7cc1b6b24ba0571350a68ef2ca2",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "init.usb.configfs.rc_infinityx",
+      "bytes": 7690,
+      "sha256": "1384154db54fe5a8b3fb62f9c8e9c6732c379066c941364c25d853ac55aa994b",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "init.usb.rc_infinityx",
+      "bytes": 5932,
+      "sha256": "b42a64eab42cdb0cbdce037348696b5169e50007109d3dca32acbbcebbb6c4c5",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "init_infinityx",
+      "bytes": 2724880,
+      "sha256": "fc0516ea375be3e96feff4440320a16e707d7ab924527c7d2d47013cb791fdf4",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "ix_bt.capex",
+      "bytes": 10248192,
+      "sha256": "b95d3dacd5b3752190940b7d43598e38ecdf91e3f81237c23c6a046861bd3235",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "ixaudio/aasa.rule",
+      "bytes": 61,
+      "sha256": "061c43ab8c6d262450c3333262cdd2faf4b06b1d4537db460f6406004216ffd7",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/client/audioflinger-aidl-cpp.so",
+      "bytes": 375456,
+      "sha256": "0a0a756f1fe95ce998aff8f845ac290e6489253ff36295eee779ed1abc9ef4ed",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/client/audiopolicy-aidl-cpp.so",
+      "bytes": 317208,
+      "sha256": "fdaf1277b62afa5e082ec5be736a453d6aed5e1ff8fa2a0f959838f1e7979077",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/client/libaudioclient.so",
+      "bytes": 1146168,
+      "sha256": "1973077ccbca04a433a3cd3c63652e0b37720da597cf76ca88e128ff8f65527f",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/extn/qtiaudiohalvendorextn",
+      "bytes": 51224,
+      "sha256": "05833ecc915c4c66ce61e83a35fa6a87a3e1ea9aa537cf2fdbe54fa39ff21adb",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/extn/qtiaudiohalvendorextn.rc",
+      "bytes": 189,
+      "sha256": "ce16627c22b58685ccf190a5279daab4ef09a9a3db7b759be8d0938e04471516",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/aaudio-aidl-cpp.so",
+      "bytes": 118280,
+      "sha256": "b139c0cf76d961ac859e4ee829df1b795ec2c31f91bc163776cc33a6eb90847c",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.companion.virtual.virtualdevice_aidl-cpp.so",
+      "bytes": 51744,
+      "sha256": "627dabdd61689684a48c0ca3bab8d2f341fc5d84370dc007e5aff5f28f69b2d1",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.audio.common-V4-ndk.so",
+      "bytes": 52296,
+      "sha256": "5a82e0929fb87be1296aecc4ba8a5c5173f5edc436fe3dd0fedefbd2745f5eb0",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.audio.core-V4-ndk.so",
+      "bytes": 318000,
+      "sha256": "41f9cc9bfb3f7604a4406354b98c8151fccaece6f162f5d68ccf54cd842590f3",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.audio.core.sounddose-V3-ndk.so",
+      "bytes": 69016,
+      "sha256": "5a53fee57f46c00d038b9586f30552c06e4293e53c0617c2e608a1c4fc7bd66e",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.audio.effect-V3-ndk.so",
+      "bytes": 329848,
+      "sha256": "a97e6dd098de3288e17507abeb36bebd7cb236fc92267275f064e5c2062ec232",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.audio.sounddose-V3-ndk.so",
+      "bytes": 52288,
+      "sha256": "80e8485b1726343de8da351d2a4ccb70717b9e12fbe324a721112b481b1271fe",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.common-V2-cpp.so",
+      "bytes": 36120,
+      "sha256": "778f2fd269506ee95068d72835df36f34a996d22947c3e045ff7a4b73dfddb00",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.common-V2-ndk.so",
+      "bytes": 51624,
+      "sha256": "a8ca92f999627400375cd55d8a8d0172b3fdd7e39ba1c3137c7dd1c32567254b",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.common.fmq-V1-cpp.so",
+      "bytes": 35560,
+      "sha256": "ac771a3a405c93f727218f616ebe6cefa45b44e6784f9358520a932da4999be8",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.common.fmq-V1-ndk.so",
+      "bytes": 51312,
+      "sha256": "576c38e8d64331594197d652f081cddc77b0d6933a0ba79ddd8099e49cff7a34",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.configstore-utils.so",
+      "bytes": 35720,
+      "sha256": "e275a2ebac2af8b2a0e42a9d1a5ecd659a3eb37997f85dd479629d179e3fae76",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.configstore@1.0.so",
+      "bytes": 169936,
+      "sha256": "3e33c213784147275a5bc0faed87813aaba8aa7bb46bc5857b9f25875e0b69ac",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.configstore@1.1.so",
+      "bytes": 135968,
+      "sha256": "42b1c3ab21a8eefbc2440afc1d16f47a697dea6e23822ad6255d35516f63981e",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.allocator-V2-ndk.so",
+      "bytes": 68992,
+      "sha256": "8db713e4e7ad7536aaf034bd6a933081cd9534b7113f1da53b1fc610b2dc03ff",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.allocator@2.0.so",
+      "bytes": 119048,
+      "sha256": "edfb9918be045da62638293540b737dfb618800acb3e84572d750fbb2d3e0826",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.allocator@3.0.so",
+      "bytes": 119048,
+      "sha256": "af906acaf5149e943da962f4209e5d3b22f3f83b2373100d380fd74d7ccc945a",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.allocator@4.0.so",
+      "bytes": 118912,
+      "sha256": "f6702e2f6a253b725cd6be182d20edb7948c999a06f7e7618e477d41d5478b10",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.bufferqueue@1.0.so",
+      "bytes": 269920,
+      "sha256": "45a40a2440591a35276ba430a170babf65944d0e1798ccedadb89989f79e1edc",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.bufferqueue@2.0.so",
+      "bytes": 220088,
+      "sha256": "956d4b4716bcf478bee82d15650539a99adc86b143befcb2a85f5f6431f4cfd7",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.common-V7-ndk.so",
+      "bytes": 51992,
+      "sha256": "0ef5eb21c69bcc7ddaeb05d7d50ba2fe122faa14e220b452606628e3439af8a9",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.common@1.0.so",
+      "bytes": 35296,
+      "sha256": "092a1da406676d11c8217f6f7c9d681b3953d5c48940bd93fcce783cd65ac511",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.common@1.1.so",
+      "bytes": 35312,
+      "sha256": "ae0a54e9d23bc4929fd21628c45f620072571de12ca94267dde5d9163bf86264",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.common@1.2.so",
+      "bytes": 35344,
+      "sha256": "92c019a340c4adda04be6826871e5cab8ae9e6b22bdc75039236becf258b320e",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.mapper@2.0.so",
+      "bytes": 119256,
+      "sha256": "a43f021c76895d7e9fe28996c77c2d0013e69c88154202d97eae86bb4ca0837e",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.mapper@2.1.so",
+      "bytes": 119384,
+      "sha256": "dab48b8cd4d03f9c15567714c2a8a81e027bdc3994e96e15fbc264d081cff84f",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.mapper@3.0.so",
+      "bytes": 135904,
+      "sha256": "88a8dd876dd1933c2812542fb5b211dea6051732badf2718e0d3101af924f529",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.graphics.mapper@4.0.so",
+      "bytes": 169384,
+      "sha256": "4677e55fea3cec3eb12341c58f3865473459f69c94365ae931d0b7e218b87129",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.media.omx@1.0.so",
+      "bytes": 502536,
+      "sha256": "cc3123cb7d0dbf8d9a6bab17bbe94404c0250e84ee0d08c6911b65ee289e80cb",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.media@1.0.so",
+      "bytes": 35328,
+      "sha256": "5a133858ea448b7f248b308503f2cd7de1dc43faa779336fb27b12387fe82f45",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.power-V6-ndk.so",
+      "bytes": 118968,
+      "sha256": "61f7b3fafa591a2e2fc15ca14e96990bcb2a185a7e7cfca32a37a5845d4018d7",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.power@1.0.so",
+      "bytes": 118920,
+      "sha256": "93279be92bd110890053c3935d2559537faa4beffac93ff376b5ce7e6687d349",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.power@1.1.so",
+      "bytes": 119128,
+      "sha256": "273059dee511089b38e87e9c2045871c0082be720ea19721f00f81fedcc4a2ab",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.power@1.2.so",
+      "bytes": 119040,
+      "sha256": "dcb7e5378d9cf8acf303de805ebe304d5db9f64c9d52f3c5d719a2b5a207ceee",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hardware.power@1.3.so",
+      "bytes": 119104,
+      "sha256": "d9619386b5bba279e4f43887c061e71003c76bbaed3492f182ac8b5401f91361",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hidl.token@1.0-utils.so",
+      "bytes": 51896,
+      "sha256": "5f77e03fcc5b1ff84c20b2ad0f292e1ef180fbc745d971fba6cfc8711038f153",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.hidl.token@1.0.so",
+      "bytes": 119016,
+      "sha256": "ffbff853a76afe52da3f5c58e690be9a2e74bc052e9dd1fb01446f86cdb718b5",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.media.audio-aconfig-cc.so",
+      "bytes": 52264,
+      "sha256": "f0efcffad68bca30ad61be006c5de3ac37a17b983c287ae07e6850945c47bce5",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.media.audio.common.types-V4-cpp.so",
+      "bytes": 140872,
+      "sha256": "9c4ac090af58ae894bd90d67570695487df8976b5c241dc9f1bbd1b87d3a1822",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.media.audio.common.types-V4-ndk.so",
+      "bytes": 168960,
+      "sha256": "8b5558017f4390cbcb7ffdc905d9932bc742fb93cf8e8e25f304f9a6e59bae07",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.media.audio.eraser.types-V1-ndk.so",
+      "bytes": 85456,
+      "sha256": "35737aa1503c8d0033d23d2aa63781ebefc01a77217700f4bc5d2299361046dd",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.media.audiopolicy-aconfig-cc.so",
+      "bytes": 51728,
+      "sha256": "5a8f7a616469be5624f1cd2f5e58a2aa54be301463044b78f8068b2c61a2a376",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/android.system.suspend-V1-ndk.so",
+      "bytes": 68776,
+      "sha256": "6946c4b54ee721a09962c895331d609d7a0d5157dc31b8dcae9cdb823ebb7e93",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/audio-permission-aidl-cpp.so",
+      "bytes": 84944,
+      "sha256": "4230034d032cb037188edde1d6864cf2581a617c28b77d834412bdebeeb9f315",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/audioclient-types-aidl-cpp.so",
+      "bytes": 89296,
+      "sha256": "0e1793af756ea49ee0df6cee20dc6b970d442054ef0e9c9e04a6df03c654cf15",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/audioflinger-aidl-cpp.so",
+      "bytes": 449024,
+      "sha256": "730798ab6849f3a3e3b7e6ed486a5d345f80b81a39a5f912821fc82fb8acc85c",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/audiopolicy-aidl-cpp.so",
+      "bytes": 349768,
+      "sha256": "ceee9c32f6f0cbd3f47b65b4498c2d761609fe0e6cfd28a7fbfbec18975c29b2",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/audiopolicy-types-aidl-cpp.so",
+      "bytes": 53784,
+      "sha256": "c16207ed584f1634993dda229808665e6d1f67e399f9aeec3d2464cc58fa44c1",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/audioserver",
+      "bytes": 3017664,
+      "sha256": "b6170ca13518889984b8399f090b66ef1a2a967e5b9e4d013e875b38f9a1438e",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/av-audio-types-aidl-ndk.so",
+      "bytes": 85888,
+      "sha256": "2471d51ef70db4fd4205f1e9c2adadd3db7e445258b6f34171a28cec3dddc07f",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/av-types-aidl-cpp.so",
+      "bytes": 85208,
+      "sha256": "b000e66648bfc06019759c1d4d416b7088bcc9d18d2326fc288d2b3a0a106213",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/camera_platform_flags_c_lib.so",
+      "bytes": 52072,
+      "sha256": "97b3d530d790f199ec6aeeddd144324d65c22bac02c0ab504a699c2d0601a689",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/capture_state_listener-aidl-cpp.so",
+      "bytes": 51816,
+      "sha256": "bdb004153f56418dcdca3fba6ee084616c3d9dfcd3d99190ed8752cdf04d39fe",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/com.android.media.aaudio-aconfig-cc.so",
+      "bytes": 51640,
+      "sha256": "caa4f279c222d68ca22ee8fb89fb8678063ccc031b49f5028080cc76c19540f0",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/com.android.media.audio-aconfig-cc.so",
+      "bytes": 52016,
+      "sha256": "a8342c160efe985ffb2cf8c9a2ee68b32feec983d8f724a6eeea71d42a145ad6",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/com.android.media.audioclient-aconfig-cc.so",
+      "bytes": 51608,
+      "sha256": "9eddbceeda3d5ce4e503dc5f4aa79eb404e37f7b12933d00e1645f922ab6ce63",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/com.android.media.audioserver-aconfig-cc.so",
+      "bytes": 51792,
+      "sha256": "b040cd997c81c61cc05a35e2136f2c520a6e6bf78f5dcdaba099fd618997574b",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/effect-aidl-cpp.so",
+      "bytes": 84840,
+      "sha256": "c47d09f3d877fd3288acf5fec55e2450221c4e63fe3091c44e8219a8b39d2171",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/framework-permission-aidl-cpp.so",
+      "bytes": 68536,
+      "sha256": "40b18a2a220550517bab7c92173f753b98f17b64b52cbd15dac97d71b779ba63",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/lib-camera-compatibility-info-api.so",
+      "bytes": 35248,
+      "sha256": "9fb523472ce5d4abe4e56d57dda94fd92f2c387ecfc697a2324cdfaaaaab4967",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/lib-platform-compat-native-api.so",
+      "bytes": 51728,
+      "sha256": "59e6ed4e5cfade951def648852a90abb4de98777fa81425047e9e0578314c3b9",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaaudio_internal.so",
+      "bytes": 551112,
+      "sha256": "b7bff237b18f6fb8bacff2d862bbf6fb5e82f9f0a7071139336df3f8bdcfe014",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaconfig_storage_read_api_cc.so",
+      "bytes": 122312,
+      "sha256": "26444db83632a8a65a7dff035c960ef3f68f0b33df0df02a62aec21952b7b896",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libactivitymanager_aidl.so",
+      "bytes": 85280,
+      "sha256": "b1dde5eaba299d3248f92459e9ac5390ca59a3ebe9515fb641f258d0ca783e02",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libapexsupport.so",
+      "bytes": 186080,
+      "sha256": "edeed646043d5e2c18872755b8f451fe9b788dec9824f30c66de5d359400e4d6",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudio_aidl_conversion_common_cpp.so",
+      "bytes": 293048,
+      "sha256": "535656ec2d0bf25045563f5a811a513ad4271efb0847170da59e22c8c582435a",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudio_aidl_conversion_common_ndk.so",
+      "bytes": 309552,
+      "sha256": "679c7b8d8cd61992e6e3975ed8e27413a9d29e36f0ab72049e7beaf46a167d4b",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudio_aidl_conversion_common_ndk_cpp.so",
+      "bytes": 139000,
+      "sha256": "495ee6dcd43e2526eda73e8da6e31192d5a43861f43ad540d283ba0c2df32390",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudio_aidl_conversion_core_ndk.so",
+      "bytes": 51632,
+      "sha256": "5df4f3a31d3839acd57604f46acc1cf7d36d2d48a944c0ee9cfe1f861e49b433",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudio_aidl_conversion_effect_ndk.so",
+      "bytes": 156624,
+      "sha256": "32a16226d34fbe951a65a492f5c6ce691d19a9546fc8eb044d139046540f28b4",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudioaidlcommon.so",
+      "bytes": 35960,
+      "sha256": "1e1aa88cf1bf1fb3d5b9cab013a48768388f0a48d20613f0dbedb06d3adf5413",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudioclient.so",
+      "bytes": 1159160,
+      "sha256": "74465c20f4d547ca47b38669825d1ef595f35fa892fdf55aac6639ff22c15428",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudioclient_aidl_conversion.so",
+      "bytes": 394744,
+      "sha256": "c570fa242c6b28547d77f42b5167168ee77ee9df6cdae3fb7cc1a2a242843c74",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudioflinger_datapath.so",
+      "bytes": 36896,
+      "sha256": "d10b4d06763647ccfbda6099671206611896779f76bae80475424a1272860679",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudioflinger_fastpath.so",
+      "bytes": 85568,
+      "sha256": "512d87ace78a58ba61914d93514ff13c62f8c93c79cb6c3a8da960e82f469bd8",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudioflinger_timing.so",
+      "bytes": 35360,
+      "sha256": "aed9ca402f82c72899945f5e9517f51c41fd0d92a07b50a5726de8ade5197a50",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudioflinger_utils.so",
+      "bytes": 52752,
+      "sha256": "32432e9f5e97732d480f92d024204cc6a18e422d3b7d4f265d0c5592c3172a02",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiofoundation.so",
+      "bytes": 308408,
+      "sha256": "36afd4e177411ddd0a4bd79955c25f151ff07afea19534f549f1c753b9b54b85",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiohal.so",
+      "bytes": 52480,
+      "sha256": "e86f676804ae7c594a545ec17c63e0bc758ba65880ad1e205a290dd8e0d011ee",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiohal@aidl.so",
+      "bytes": 1632304,
+      "sha256": "955c20009e4ddd7c7214f9f8a809f3b4dbd2d3db2182f324852744e49f39873a",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiomanager.so",
+      "bytes": 51976,
+      "sha256": "a29fe1e7bfad3f38ba6fb007635ce39c8e832fdfb9d83c853a1072dc1782964c",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiopermission.so",
+      "bytes": 169616,
+      "sha256": "f97cf28659e329c5f158785a06b1f4dd73ba9ebabadc8506349a401b3b973f9e",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiopolicy.so",
+      "bytes": 108304,
+      "sha256": "650f4e45ee25d6e2f619e0a1532e2f06dfb3d61534534aa10bfa3241cd7ab554",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiopolicycomponents.so",
+      "bytes": 705736,
+      "sha256": "68f94760f0b997400508a7853e5fca18f3cce6bfb597633898b2fe62ce09acda",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiopolicyenginedefault.so",
+      "bytes": 322264,
+      "sha256": "d423f0d686887283b20885a5c7a04cfc7b7d22e2065179c894b3c44415cd023f",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiopolicymanagerdefault.so",
+      "bytes": 734912,
+      "sha256": "0c764bb5e2c742d68937a3d3505c4343665d4ad40056c305199fdc1778f79ca4",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudioprocessing.so",
+      "bytes": 764848,
+      "sha256": "360d984363f966600974917923d97353eb583b8f91b84eca6b49d197992df527",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiospdif.so",
+      "bytes": 51872,
+      "sha256": "510b76cb4f88305be1aa38b6fbd450e32b1006f8c1861520f48eb86b0e0b07a0",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudiousecasevalidation.so",
+      "bytes": 36264,
+      "sha256": "a8c516e0fc55e07d1f7e816636b8b60e0182117a595c325e7cbb50050f7e0dd9",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libaudioutils.so",
+      "bytes": 398864,
+      "sha256": "fd250cbb9034b6a47d4f16b27fdfb5df37e665fd2410e689a0b005240a118ccb",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libbase.so",
+      "bytes": 218624,
+      "sha256": "b75fe4acf74aff8c4852655aa05204aa58f87bf31d46c0eb640d941c2ffb1dc8",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libbinder.so",
+      "bytes": 935616,
+      "sha256": "16f23e8487e4fbbcc85484d0b1948cd03ebf057443462c57f61d847a9a329f49",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libbinder_ndk.so",
+      "bytes": 187808,
+      "sha256": "8bf1255fa0130bdb175787a2eff33dcb33e60de1e669812ace65f36d48ca5acb",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libc++.so",
+      "bytes": 1109112,
+      "sha256": "dd327fb7c8d4abcb0fbb5bb839a946d365102af120466b956637e3559f4353e8",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libcamera_client.so",
+      "bytes": 649080,
+      "sha256": "9d6db160517dddfcb486807404f1726818bf252f8a05beb52727072d8067b4f7",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libcamera_metadata.so",
+      "bytes": 90448,
+      "sha256": "e7f89e0aac39d5c984d1446a4b46bbf05298beefa1f0a29492cf219d91628eaf",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libcameracompatbilityinfo.so",
+      "bytes": 35504,
+      "sha256": "26e5204f820e1373fc25222ee6e3371ad0974c431f3f6d4486481a9a6fe22653",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libcutils.so",
+      "bytes": 118288,
+      "sha256": "9373daaefeb3b139d4d749171a7db759b4decde8d78dd875700c0c5bd15bc3bc",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libeffectsconfig.so",
+      "bytes": 69072,
+      "sha256": "dcd1ea6150f28c13bde776b72772acce372243bae6bcf3a94f4ed074db7ab60f",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libEGL.so",
+      "bytes": 270544,
+      "sha256": "0ff9181b9fef35e74a456c7b3d9aadcb0cd87d90b58ab7282b584eff532f55b2",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libegl_flags.so",
+      "bytes": 51576,
+      "sha256": "d68534f9e5e043ae43cb33d76d08466939a715f6f3a6df437c45fc36d22d7554",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libexpat.so",
+      "bytes": 184888,
+      "sha256": "ca7754e7f9574eb395a656d3ab03595e4f19326feb8b445c0a624a5168d2d44b",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libfmq.so",
+      "bytes": 35920,
+      "sha256": "3d6ef7ab8734a72df6fa7d3f743918137f22f2e2f7076440d1633ab25b896137",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libGLESv2.so",
+      "bytes": 117208,
+      "sha256": "61e9be34180c6f822393e109a4dea049c484b3c21e8daabb25795944f52264b3",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libgralloctypes.so",
+      "bytes": 101552,
+      "sha256": "745fb8d17bafc601836640db3f4711d75f8e1a67e2b4669328b324d0b93a3218",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libgraphicsenv.so",
+      "bytes": 85704,
+      "sha256": "3890f8481386723bcd15d7c37c0064f8ea237d62af774a678ded5bc9c6974124",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libgui.so",
+      "bytes": 1777720,
+      "sha256": "ec9c07c2b766aee9b5abd0abe1d7bbca5cddbcd6a06ff6e0b4f0f6fdc5e63398",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libhardware.so",
+      "bytes": 35584,
+      "sha256": "86945f434e5d16f92a301b4820f3b49a505185861521fbd81196929393cb384e",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libhardware_legacy.so",
+      "bytes": 52144,
+      "sha256": "62ae7353015ccbdbaa5dcfc2abe9adc85b8c1cf78083d6eb2340387f3e2147a8",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libheadtracking-binding.so",
+      "bytes": 37296,
+      "sha256": "cfe5474acf1997cbb44b5b1c5d220a838749c87f6b15db14b54ffcc9d9f7221c",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libheadtracking.so",
+      "bytes": 104664,
+      "sha256": "7d17a7a6386b731306cb69cd7b677901575655eaa1a0c9e3b4ae8e0feb255f17",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libhidlbase.so",
+      "bytes": 745960,
+      "sha256": "72e5e522a5d2b4367f6397aa83c16610d51c25b977374220bbcff05c4b19608d",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/liblog.so",
+      "bytes": 102416,
+      "sha256": "f4b2c907677919bbeea7bcadf084ae14f72ceca23ecad2ef561d67008841550a",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/liblzma.so",
+      "bytes": 200160,
+      "sha256": "f4cdb70dca6cfa3ed92f3ae5531ab60fefe381831839c11c2ab121c8d4a99140",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libmedia.so",
+      "bytes": 735472,
+      "sha256": "8f0ce9ebb9da1310ace12473baa145a4971f924d70f1983a6d6dffba0a848af8",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libmedia_codeclist.so",
+      "bytes": 102184,
+      "sha256": "bcd120d12283d02bcdc8455c42b0c6bd84a9bd4af8ca61fa81ed613749708e93",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libmedia_codeclist_capabilities.so",
+      "bytes": 220040,
+      "sha256": "ba2ca4f71845d59411a12d91bf4c6eb7c7e0ca8f404c3cb1d74ed1c3a159055b",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libmedia_helper.so",
+      "bytes": 138320,
+      "sha256": "2639c8d507988f6c1aab6e42546b2707621f62316b367b68407a95b2f07e9b23",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libmedia_omx.so",
+      "bytes": 218840,
+      "sha256": "ab9e1448dcb17c68b82b9b30cd15888af9e564f592d9b44b77b8a9ff590150b1",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libmediametrics.so",
+      "bytes": 104608,
+      "sha256": "0085382bde10f6d59682272447b813fcfae8ede8c006f34c5893329ab3ad222c",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libmediautils.so",
+      "bytes": 661712,
+      "sha256": "a8acd63ac74a8a9fb3af2e56a3bde3212a639f2ed241b3bb59486336ad7e164b",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libmemunreachable.so",
+      "bytes": 358768,
+      "sha256": "ed1c037c537cc312f892c468cff7e6a7473a9d6d39f049beb33e13174c0ccf3d",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libnativebridge_lazy.so",
+      "bytes": 51496,
+      "sha256": "f69d438928fc455a6fec4090b4e937f5147dba3209e0571d41bedcd459fcea9c",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libnativeloader_lazy.so",
+      "bytes": 51584,
+      "sha256": "2840d0359664052d22360a3d41ac2fcf1eb28f7a2b9e2b0d35d128b4dadc3fe2",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libnativewindow.so",
+      "bytes": 68240,
+      "sha256": "8978ea7e83e48e4cc25c9b10cfeb179e4aeabb7606c9b43a5dde6b0cbfc03dcc",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libnbaio.so",
+      "bytes": 70792,
+      "sha256": "1345e8b217f9ab05c32106b22f52bf14a9bdceda518fd3230838a0218c75a44f",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libnblog.so",
+      "bytes": 251672,
+      "sha256": "77ec77477431c988a4fcf76f9b9719cbe1c7eb6252d1bcef30cba375a18167ca",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libpermission.so",
+      "bytes": 101688,
+      "sha256": "35371012dad6a6fe350186d34f6d01fe18177c328cb7c3ee6ecc856b09ee329a",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libPlatformProperties.so",
+      "bytes": 119096,
+      "sha256": "9453edcecab54a50da793cf98be75f9603e77b5732f4deb5634faa11bc853fc5",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libpowermanager.so",
+      "bytes": 349888,
+      "sha256": "40cbe3cbda5b5d4154f5ce245c6c3f9e88595c9310702f234e277e2236b2b3df",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libprocessgroup.so",
+      "bytes": 367152,
+      "sha256": "77a0e272ed5a6663e586e34b09ebb2a57bc74c2cd71f982b192272a9fcbfdcfb",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libsensor.so",
+      "bytes": 118632,
+      "sha256": "9058a1453f2930a67b9a926f3dcd1e481aec69226557d5ad6a81fc79ec144989",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libsensorprivacy.so",
+      "bytes": 84960,
+      "sha256": "da51c0d193a8e14c11f94b95307e795707bab5142c364de667cf8e45c12fde9d",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libshmemcompat.so",
+      "bytes": 35904,
+      "sha256": "fcda99c156a4e4d648c58729ac28ab4bfe4f41431597008955557519406f1055",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libshmemutil.so",
+      "bytes": 35328,
+      "sha256": "1e93a3c2774fe5af1de9825c9b2e557f9e142b33cd6afd55fb761d07f1c1d3ad",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libsonic.so",
+      "bytes": 35424,
+      "sha256": "3ddf59e034877e19a5b2c5eab47c012fcd2d29ca6f3c4270afc290d263694b4f",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libsounddose.so",
+      "bytes": 102808,
+      "sha256": "e07271552fdfd008835e8485cbd968c8b14027f64cff933284e73c380a82d8c6",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libspeexresampler.so",
+      "bytes": 51768,
+      "sha256": "9b7e87c3b1980c2f0786c2a4d378ba5b96163f45179c5d324f549d30cc35bf71",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libstagefright_foundation.so",
+      "bytes": 252840,
+      "sha256": "a16ff304c5adf8e57278b90a3090a7071ed08fd4989adecd9104a10459f45f2a",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libSurfaceFlingerProp.so",
+      "bytes": 118184,
+      "sha256": "5ace9a8ae9adc4e8a5aba9d6396caae53ce2bc0a8a43c3c981fe796a28a8a354",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libsync.so",
+      "bytes": 51304,
+      "sha256": "83a18dc262665eb8b4df9edeeb21818f6ebf0d4dcee23472984efdcc653228cd",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libtinyxml2.so",
+      "bytes": 150848,
+      "sha256": "be393f837f4126ecf9ec58235356a743839feda2624a553f938d963d8ff147be",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libui.so",
+      "bytes": 444600,
+      "sha256": "c21670e9aa34f0c8256e78feee4b9a3f5fe0df58c39db9f2c8d0b739b6bb20b9",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libunwindstack.so",
+      "bytes": 738344,
+      "sha256": "de6ca9edef97dff0d9aae9c370b9b8f7226a307da1a2aaa51b7eeb5940093b3d",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libutils.so",
+      "bytes": 151968,
+      "sha256": "cb1fe0941ae6aacd70d8842eb51894845dfdad61aff4718683d7b6d93b006245",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libvibrator.so",
+      "bytes": 68560,
+      "sha256": "717ba27059dcc9981d98e73df854382f13a85d32ad55ffd5433c4c12e2b9087b",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libvndksupport.so",
+      "bytes": 51424,
+      "sha256": "de7820cb957f1a9c84caa9892e319cbf8337d2f6098558fd81e1200c43af5d69",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libxml2.so",
+      "bytes": 1175952,
+      "sha256": "e8c62ecbca464a0c235a6fc7a1d9a3bfede411f47f230d659bb18a0cec15a288",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/libz.so",
+      "bytes": 117968,
+      "sha256": "441a75bd189547f828486efc7233c8b5997e62c75ec50d43aebfdbb1c99f0881",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/mediametricsservice-aidl-cpp.so",
+      "bytes": 51816,
+      "sha256": "0fdfdd731b18d4c12beee92b38c9745dc13eca171cbaa286ac34cd9a68a25ca8",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/packagemanager_aidl-cpp.so",
+      "bytes": 85248,
+      "sha256": "afa1c67d56b298dfc1504a04ca54f751f9cb67b9342a4e2f9fc742f4019143be",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/process_info_service_aidl-cpp.so",
+      "bytes": 51832,
+      "sha256": "54b10c2dc63ec7183ef819ffafbeca85e39ebfad988e1317bcc537ce2f4235cd",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/server_configurable_flags.so",
+      "bytes": 36288,
+      "sha256": "ba52aa9aed5ca28840a73a1657edc183cc2bd3796f37351f835f593b2ab204ad",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/shared-file-region-aidl-cpp.so",
+      "bytes": 35664,
+      "sha256": "bb934d4404d8f7983ff2242a2bd04120db6eb92f9114e05d538dfa8786567726",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/spatializer-aidl-cpp.so",
+      "bytes": 118088,
+      "sha256": "b76eed47ee5d1a768a0454ef757c60bd75d510beb00adb8514f204c74d77e70a",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/hw/ix/volumegroupcallback-aidl-cpp.so",
+      "bytes": 51832,
+      "sha256": "a829eda44d7a8bb53a1067ca86d86b6a5774f0e42e46b439cbaffcc6d2526459",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/launch",
+      "bytes": 6880,
+      "sha256": "45d88314caee9f1fae9c76b8a6d23d3fd2d78e4df661495fb7d98a3fa8caa66f",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/server.rule",
+      "bytes": 57,
+      "sha256": "e0fdf850dc6533b9e849fc90d69bb2b019eada886e0d78dffd3ca939375e03a9",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixaudio/trial.jar",
+      "bytes": 52542480,
+      "sha256": "46cf2c0f27ad0cd609c1250d7d40f03aac34d78c432e7ea708e46c622fa06107",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "ixCarrierConfig.apk",
+      "bytes": 268893,
+      "sha256": "9c15720c253c8504b7856aa520a9459acf0b447b6b50d0a99639cbca61ca53aa",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "keystore2_infinityx",
+      "bytes": 2353936,
+      "sha256": "5d738d6d16065b15f280e813982d22457732c614a3dda6f5e6ecf556b1bd9d3b",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "libaudio_aidl_conversion_common_cpp_xmos.so",
+      "bytes": 309856,
+      "sha256": "b5217def4d4526cf50bbbd7f7e081292922d2b32d11877053ea04a786420b5f9",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "libaudio_aidl_conversion_common_ndk_xmos.so",
+      "bytes": 310016,
+      "sha256": "d39ef00fccd8c00b23806fc254f228f643cfe1c2d9bc40a274678115684989d1",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "libaudioclient_aidl_conversion_xmos.so",
+      "bytes": 394912,
+      "sha256": "66bb2f17668473f0e8c3fb423049ae474a5136084476b61b504a3fb6d1e0020e",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "libaudiohal@aidl_xmos.so",
+      "bytes": 1656368,
+      "sha256": "2efff21fe29affb16a369610af8c5523cefc9645a44fef6473152b99bceb690a",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "libedmnativehelper_xmos.so",
+      "bytes": 48248,
+      "sha256": "6c38ced82247da0d46c45a3c22204fdc3c70557f98258af729abaf9aa03ee3f9",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "libinputreader_xmos.so",
+      "bytes": 1442048,
+      "sha256": "dc23c26feb321834b5c5359775779569fedb410c8360e65c7072bc1019cf0a0e",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "libvibratorservice_xmos.so",
+      "bytes": 152840,
+      "sha256": "363c490cbacc2b2b139cf58bc447829000ffbfdd40944b18a24499bfeabec068",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "plat_sepolicy_xmos.cil",
+      "bytes": 2333117,
+      "sha256": "948efde86b19604cea2742fbcca5568b7ff200f188b8d664b8d05e92b054386a",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "privapp-permissions-xmos-qims.xml",
+      "bytes": 587,
+      "sha256": "ac2d11b3f40027db84e453840538db619c9da4abc98014986e59084a9bfaa5f4",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "sec_touchpad",
+      "bytes": 7392,
+      "sha256": "0db200de460681ef1f4dbc044981d9950abdb95735d2d0fbb8c47dfa08b04efd",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "secilc_infinityx",
+      "bytes": 387400,
+      "sha256": "c6722203b079eb9421f2bde7fe415626b030bb4e40cd8026750c6f352bbff734",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "SecSettings_xmos.apk",
+      "bytes": 118782316,
+      "sha256": "93eafdc6d4c83cb51a9ebb4fe71990a075bde3f0329ab797d2e5450fde45a1d7",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "services_patched.jar",
+      "bytes": 38705015,
+      "sha256": "7aec4192ab8e0e0e9d44166bff1cfaba0f72c046ee062c1fefcd066f41e8c218",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "surfaceflinger_patched",
+      "bytes": 8482440,
+      "sha256": "82efa120323151be1f7ab88f09793cc3f4889628fe51269067f6191833bad4b8",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "SystemUI_xmos.apk",
+      "bytes": 91671940,
+      "sha256": "230940e0ba08ffa95566690be4c6eaa94c147b5e749714e1df43fed4f9b73356",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "telephony-common_patched.jar",
+      "bytes": 6805412,
+      "sha256": "796357edfb911168d79546b88b269fdf0e1c1b09be75690837e7352ed6504922",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "vdc_infinityx",
+      "bytes": 119568,
+      "sha256": "eaaf1baaaea83a3b611feb3774f7d3275fa3d52d7a5a0d874da3ec2884d06c20",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "vold_infinityx",
+      "bytes": 1056784,
+      "sha256": "d610380b8264434289b6a43da5e35fde957da916b404238245fd6831db7a9ef1",
+      "origin_group": "infinity-extraction"
+    },
+    {
+      "path": "xmos-dt2w-perms.xml",
+      "bytes": 204,
+      "sha256": "742db4c842d5950df01ae8382c7278374953d2dd8e56a662738b69eedf8fbfa8",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "xmos-system-perms.xml",
+      "bytes": 21822,
+      "sha256": "8fb43ce16f54e48c0e4a4c3e456a10dd8f294f035737e6f49e6ee24f97472a48",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "xmos_bt.rc",
+      "bytes": 300,
+      "sha256": "afd79a4c2521e8483036f2713d820b258c3bc5774c26cf52d27d59f2688e1b40",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "xmos_dt2w.rc",
+      "bytes": 157,
+      "sha256": "094d65fc0a98ebae128315b6e9b3a55287dcdb693c0283d6bb9a2254d9c5c526",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "xmos_simpb.rc",
+      "bytes": 6965,
+      "sha256": "aa55a6740956c747bfaab1fc19b454d4f26f9dd9b9ce7816276d62772d3d50e6",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "xmos_touchpad.rc",
+      "bytes": 210,
+      "sha256": "0f77f206915cad0f9ede81154ac79d2e17988d58cff53ae4e04f2d7dd41dda58",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "XmosDt2w.apk",
+      "bytes": 12708,
+      "sha256": "641a1bed29923b03b30826d2176c4063b15f9e9fd5722699b262dfc23a53fc7c",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "XmosImsOverlay.apk",
+      "bytes": 8538,
+      "sha256": "4cf4f9ce528ac29676cabb4bea23f6640bc03de8e353d85d83fabfd414df512d",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "xmoslog.rc",
+      "bytes": 175,
+      "sha256": "abe922d25f8b82cada874f659478eb970f3b3851a66920c0d3177f82fa98d24d",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "xmoslog.sh",
+      "bytes": 375,
+      "sha256": "92f18ae767f99659813f41f6cb6a9c4f273c22eec53f78e8c8b444dbbee65810",
+      "origin_group": "staged-generated-or-manual"
+    },
+    {
+      "path": "XmosNfcOverlay.apk",
+      "bytes": 8538,
+      "sha256": "a40a8e153f524fef65c33f2879f1b192dbb3fbca611c16c8f365f7e8e7701354",
+      "origin_group": "staged-generated-or-manual"
+    }
+  ]
+}

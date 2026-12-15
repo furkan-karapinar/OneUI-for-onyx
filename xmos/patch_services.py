@@ -46,7 +46,7 @@ import argparse
 import os, re, shutil, struct, subprocess, sys, zipfile, glob, tempfile
 from pathlib import Path
 
-SMALI_DIR = os.path.join(os.path.expanduser("~"), "tools", "smali")
+SMALI_DIR = os.environ.get("SMALI_DIR", os.path.join(os.path.expanduser("~"), "tools", "smali"))
 BAKSMALI = os.path.join(SMALI_DIR, "baksmali-2.5.2.jar")
 SMALI = os.path.join(SMALI_DIR, "smali-2.5.2.jar")
 API = "29"

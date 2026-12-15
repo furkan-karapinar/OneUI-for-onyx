@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Samsung SecNfc never starts NFC on non-Samsung kernels (/sys/class/nfc*/nfc_support missing),
+     so NfcService must not wait for the OEM extension to trigger boot. -->
+<resources>
+    <bool name="enable_oem_extension">false</bool>
+</resources>

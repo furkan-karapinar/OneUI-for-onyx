@@ -36,6 +36,21 @@ The device test configuration intentionally disables file-based encryption and
 ADB authentication. It is unsuitable for sensitive personal data or exposed
 wireless debugging. These choices are not a recommended release configuration.
 
+## Developer onboarding
+
+Start with the [documentation index](docs/INDEX.md). The detailed Turkish guide covers host setup, donor downloads, input hashes, staging, patching, image metadata, known gaps and device validation.
+
+Quick local checks
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python tools/preflight.py tools
+```
+
+The preflight command reports missing tools and does not contact a phone. Firmware download entry points are in [INPUTS_TR.md](docs/INPUTS_TR.md). Full rebuild limitations are explicitly listed in [REPRODUCIBILITY_GAPS_TR.md](docs/REPRODUCIBILITY_GAPS_TR.md).
+
 ## Source layout
 
 - `xmos/patch_*.py` contains targeted framework and vendor compatibility patchers.

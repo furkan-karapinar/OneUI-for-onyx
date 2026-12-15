@@ -1,0 +1,26 @@
+# Bir satira bir yol; imaj kokune gore (bu imajin icinde). Kullanici onayi: 2026-12-13.
+# AR Emoji
+system/priv-app/AREmoji
+system/priv-app/AREmojiEditor
+system/priv-app/DressRoom
+# Microsoft
+system/priv-app/OneDrive_Samsung_v3
+system/priv-app/YourPhone_P1_5
+# Play Store'dan kurulabilir
+system/app/SketchBook
+# Fazla TTS sesleri (en_US_l03 kalir; Turkce ses imajda yok)
+system/app/SamsungTTSVoice_ar_AE_m00
+system/app/SamsungTTSVoice_de_DE_f00
+system/app/SamsungTTSVoice_en_GB_f00
+system/app/SamsungTTSVoice_es_ES_f00
+system/app/SamsungTTSVoice_es_MX_f00
+system/app/SamsungTTSVoice_es_US_f00
+system/app/SamsungTTSVoice_fr_FR_f00
+system/app/SamsungTTSVoice_hi_IN_f00
+system/app/SamsungTTSVoice_id_ID_f00
+system/app/SamsungTTSVoice_it_IT_f00
+system/app/SamsungTTSVoice_pl_PL_f00
+system/app/SamsungTTSVoice_pt_BR_f00
+system/app/SamsungTTSVoice_ru_RU_f00
+system/app/SamsungTTSVoice_th_TH_f00
+system/app/SamsungTTSVoice_vi_VN_f00

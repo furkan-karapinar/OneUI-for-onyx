@@ -13,7 +13,7 @@ Usage: python -P patch_framework.py <stock framework.jar> <work dir> <out jar>
 """
 import os, re, struct, sys, zipfile, subprocess, shutil
 
-SMALI_DIR = os.path.join(os.path.expanduser("~"), "tools", "smali")
+SMALI_DIR = os.environ.get("SMALI_DIR", os.path.join(os.path.expanduser("~"), "tools", "smali"))
 BAKSMALI = os.path.join(SMALI_DIR, "baksmali-2.5.2.jar")
 SMALI = os.path.join(SMALI_DIR, "smali-2.5.2.jar")
 API = "29"

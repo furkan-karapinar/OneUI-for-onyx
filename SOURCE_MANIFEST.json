@@ -1,19 +1,19 @@
 [
   {
     "path": ".gitattributes",
-    "sha256": "494140b38779f0de3ad665d7bf71695a30ef7b581e3046a0b91e06a76262f97b"
+    "sha256": "d51df07ac67287fd6d080ab26940dc4a3f45fff022d4fe6c6dc195518054095d"
   },
   {
     "path": ".github/workflows/source-checks.yml",
-    "sha256": "b3948cb34d3a63b1e5bb58557fbfbdf1ed09a6597b70700cafcd134674f85cc9"
+    "sha256": "4905781f968c1514b38ae8c1c30ee608cca3f510dfb688a8258af94af8db8652"
   },
   {
     "path": ".gitignore",
-    "sha256": "9fb72b849f48c75a49e803e689f64571f1ff80a5e6ee843dbfb29001248e68f7"
+    "sha256": "e7b7fa6317d9be51c1fc437a51314b5f61cb46e34d32d371cfde34f045e13094"
   },
   {
     "path": "BUILD.md",
-    "sha256": "2d75b3e853cb475a968541f7dfd72f50d8c23e142c1a2a1791b1e93e1c2af5c2"
+    "sha256": "cacacd49371c524db7170fdce719d5a0181905c7f7bad74c2b9b6135bee07727"
   },
   {
     "path": "CONTRIBUTING.md",
@@ -29,7 +29,91 @@
   },
   {
     "path": "README.md",
-    "sha256": "e648d275f3bfe08b8eacc66af602f911ea2dae7f53dcec31eb0ac75d2841720a"
+    "sha256": "63e60b510ab59da829aa67cb7e1ae2f955a3c34f1aa7ec26ac3f5ec049596a1b"
+  },
+  {
+    "path": "docs/BAKE_INPUTS.md",
+    "sha256": "38d7ef221aabd0528e954b3810283ca187073afb92d29adbf710044e1ea9f3a9"
+  },
+  {
+    "path": "docs/BUILD_PIPELINE_TR.md",
+    "sha256": "fd7b4125ea2943afdc0a94a84908dc499752116a8f1b208f9ca520d52444f14c"
+  },
+  {
+    "path": "docs/GETTING_STARTED_TR.md",
+    "sha256": "6c62782543c886e9d95552dd9fa71de0d95958a754de6c0002ae8831402f8234"
+  },
+  {
+    "path": "docs/HANDOVER_TR.md",
+    "sha256": "2bd7329a7026724a0ddf1386c5114b28ca9ec41fb2260b899b71f9f6b5aeb9f4"
+  },
+  {
+    "path": "docs/INDEX.md",
+    "sha256": "b9865be341ff2a5496a3cffbe54841e91ec53e94ccbb281d7f2a3e63b7a2c03b"
+  },
+  {
+    "path": "docs/INPUTS_TR.md",
+    "sha256": "297a7c4e6ed10ec1deea1f2a95430069288a5d9116e8b7227e9d8c8a0ba14b73"
+  },
+  {
+    "path": "docs/QESD_TR.md",
+    "sha256": "e948c88e8572adadd57d186e575ea8f24cbf96f615072aa46107cd84fbc92156"
+  },
+  {
+    "path": "docs/REPRODUCIBILITY_GAPS_TR.md",
+    "sha256": "e23b79eb41f93ecda86e8f9394f4f908100fce3cd57053c3cfc8654c598d21f7"
+  },
+  {
+    "path": "docs/TEST_MATRIX_TR.md",
+    "sha256": "3e14e3fc8b57ec3a47cfd7b35b082eec65508b4bb368aae8e1c2020d5249d5d1"
+  },
+  {
+    "path": "docs/TROUBLESHOOTING_TR.md",
+    "sha256": "2ef2c49ee3d9125b63fc64cdf542e04a7de95e186027e3429fbff40f4cf33150"
+  },
+  {
+    "path": "docs/reference-inputs.json",
+    "sha256": "c2abcc821f2ec1b3b64d43c58a9b0d9705efa617582339a6311a57f888862934"
+  },
+  {
+    "path": "docs/reference-stage-manifest.json",
+    "sha256": "dc0944d2b2dc87abda21c1549796977ffc7da864150a3f94dcc54b1c54a1e405"
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "605626bf993af7cfcdde06dbea14bec3d79f8cd75de1c02ed35dc99e38bdb87c"
+  },
+  {
+    "path": "tests/test_developer_tools.py",
+    "sha256": "110bf67dd1bafede25c2f8eef1d6a365cf20d719a9e40bc6499cf3a09b200dcb"
+  },
+  {
+    "path": "tools/ayiklama.txt",
+    "sha256": "fcaa2c500eb0f193199b7b4cc7667d40b9183445c45ad0815512108fe203ffb5"
+  },
+  {
+    "path": "tools/build_audio_trial.py",
+    "sha256": "348a7ad61cc17c49092e532724b7b676c93f85b77e3c6c68ae793e26998962ca"
+  },
+  {
+    "path": "tools/build_dex_trial.py",
+    "sha256": "505594d54332e8442a8bfd706e35a58cae946a1ffeb661fead7e678a993e8322"
+  },
+  {
+    "path": "tools/debloat/product.txt",
+    "sha256": "af47b7e5b5b87fb996bf40257fab810198a367b847235303ca4ac114ec0f2183"
+  },
+  {
+    "path": "tools/debloat/system.txt",
+    "sha256": "1517023c3861a3d20920c91cfb9a088c5aa06b886f7b454d038c062e50fb3269"
+  },
+  {
+    "path": "tools/download_smali.py",
+    "sha256": "ba4e6581a00efa0045de5238418343a4797bf67eb774ecadf683bbaf89b8074c"
+  },
+  {
+    "path": "tools/ilerleme.sh",
+    "sha256": "8995d7f69afa43f7384384dfeb572d31bcd26d85eb72a239cfe7f54f6f67b463"
   },
   {
     "path": "tools/image_output.sh",
@@ -97,7 +181,7 @@
   },
   {
     "path": "tools/oneui_onyx_power/build.py",
-    "sha256": "d4511d63afcc53f7afd19b69bf46f5df18f22bc09c313a59bf09d9750a2fc599"
+    "sha256": "5679e9e642d7724196e57182ed6096fdb2ac38ff8e15ea3618d1d4059108a419"
   },
   {
     "path": "tools/oneui_onyx_power/module.prop",
@@ -132,8 +216,32 @@
     "sha256": "e3fe4e697fa19ce1924f1182d6fd9ad4080683bb14823836d1b0ae9cdeaa38ef"
   },
   {
+    "path": "tools/onyx_charge_probe.sh",
+    "sha256": "4134478754ce3b0e73892b2da9ba8ddf7da38bba37ff1ce69cae04b5f593556a"
+  },
+  {
     "path": "tools/package_daily_support.py",
     "sha256": "f7a762b87e4d83b0df82e97064f577e27c47dcd17ce1e4d43db472b075f2d39b"
+  },
+  {
+    "path": "tools/patch_sepolicy_classes.py",
+    "sha256": "442c2770cf1d41b75a2e4fadda03faada202b729dbe9bf818fc297e2ac51820b"
+  },
+  {
+    "path": "tools/patch_vibratorservice.py",
+    "sha256": "a46d9a434b1dad85915bc762698bef35ed0dfe461318391ac260e9ce1e3d6c94"
+  },
+  {
+    "path": "tools/payload_extract.py",
+    "sha256": "ad568a2db1661d868c01318501a08f2cefed547d9bc8c674b847b6d744019f8d"
+  },
+  {
+    "path": "tools/preflight.py",
+    "sha256": "e5e1c86b89faf21999d9c35c18560cd2d939366f28bf31e23510674a4e63c31f"
+  },
+  {
+    "path": "tools/qesd_bridge_trial/QesdBridge.java",
+    "sha256": "2d89d84f2bab347a5e8b2ac9fcfe99a87203cfed3adf8e6ee5cfc5af7fe45fe6"
   },
   {
     "path": "tools/qesd_bridge_trial/module.prop",
@@ -144,16 +252,16 @@
     "sha256": "630ff2bafc756de4b5630f4903407047c622dee08bbe6c16248469e727c91b28"
   },
   {
-    "path": "tools/qesd_bridge_trial/QesdBridge.java",
-    "sha256": "2d89d84f2bab347a5e8b2ac9fcfe99a87203cfed3adf8e6ee5cfc5af7fe45fe6"
-  },
-  {
     "path": "tools/qesd_bridge_trial/run.sh",
     "sha256": "86589ceb897dcb2e9961a621c9cc1acc374b639643f60104bb65426a6eec0b36"
   },
   {
     "path": "tools/qesd_bridge_trial/service.sh",
     "sha256": "42920a5a44ce88c20354f556ecd4b2df2e72d2552f7ebc60d96da16eaf82710a"
+  },
+  {
+    "path": "tools/rc_clean.py",
+    "sha256": "f7e8dbdf1e0be1e48c2aeff6004dafe1a555173554083605849a3495d7cc6e0b"
   },
   {
     "path": "tools/repack.sh",
@@ -165,7 +273,47 @@
   },
   {
     "path": "tools/rom_bake.sh",
-    "sha256": "ffac8e8095e7d2f869ddbb9dafc1befce4d7d3521c6ee702214c09523027a54f"
+    "sha256": "a95b0637e5773da1937cafbd17ab5ee1c00377dad954ba32ff0ef6d9ef7d32b6"
+  },
+  {
+    "path": "tools/setup_wsl.sh",
+    "sha256": "bc2617ca5032444541bb65d7586ce8930da0ed66b912313607b6380a0dbb6f0e"
+  },
+  {
+    "path": "tools/size_check.py",
+    "sha256": "953fb6c3b16fe1723efbbd18836b2cc08a6e71b3d759fdd74ace52159087117e"
+  },
+  {
+    "path": "tools/stage_from_infinity.py",
+    "sha256": "288e919f2271a60e6b146894e0a085aa24ff742e17781fae46d013a3fc102764"
+  },
+  {
+    "path": "tools/unpack.sh",
+    "sha256": "a0a018763cff7311a75ee1622ef3c01ef6461448f1843798e19c8df56a51616e"
+  },
+  {
+    "path": "tools/update_source_manifest.py",
+    "sha256": "f834c9f3c0af9b37b0558bcd53940eee4199ea47b86dc6ce8b11e76c14541a1b"
+  },
+  {
+    "path": "tools/xmos_dt2w/AndroidManifest.xml",
+    "sha256": "47aa9a3eeb944e1349777f44081e6557a9a335261ace4d9909d8d9828185e6b7"
+  },
+  {
+    "path": "tools/xmos_dt2w/src/org/xmos/dt2w/Boot.java",
+    "sha256": "1d901d3628cb47c8cc1080bb5750f71283c52f0044ca055fb624071cac14c3b6"
+  },
+  {
+    "path": "tools/xmos_dt2w/src/org/xmos/dt2w/Dt2wService.java",
+    "sha256": "a87545e38f59c109ad6c1d6ed6ca311461c3affc26a922bd6c8be86d0e7fa790"
+  },
+  {
+    "path": "tools/xmos_nfc_rro/AndroidManifest.xml",
+    "sha256": "79f1fae1fd8b7254ce6b1495027c72bb33c95457ad3b1be5f53a89239278cc65"
+  },
+  {
+    "path": "tools/xmos_nfc_rro/res/values/bools.xml",
+    "sha256": "0a81c6671d69f9370ff417a92a3c318f186617d854729b528a2dc3058e3498bc"
   },
   {
     "path": "xmos/dextool.py",
@@ -177,11 +325,11 @@
   },
   {
     "path": "xmos/patch_ac.py",
-    "sha256": "302ba126db52f816e626dceae1a9618a6e7fd1403f2d338a13410019f84fe580"
+    "sha256": "9e56b5370069481e7ceeb395769d0b5d76eab8372af70e881a2c5ef4636e057f"
   },
   {
     "path": "xmos/patch_audioflags.py",
-    "sha256": "e1c9c41ef953ca6711330179407f6365ff489a13e6fbd6386462391b90188e7b"
+    "sha256": "85502ddcba55b6550f929cea9e9f4b77265626156f3128cb178b4e64e1f28368"
   },
   {
     "path": "xmos/patch_brightness_clock.py",
@@ -197,7 +345,7 @@
   },
   {
     "path": "xmos/patch_edm.py",
-    "sha256": "a7049ae63677e61c3a63a0eea75cd56fb37002c70f1c22683163912e3efc5123"
+    "sha256": "26c56d3a72b1ecef4f14ac5d384c84fa5b53e8621bcc8660bb2fa12c23258cb1"
   },
   {
     "path": "xmos/patch_format24.py",
@@ -205,7 +353,7 @@
   },
   {
     "path": "xmos/patch_framework.py",
-    "sha256": "58d9c89547bdeea3a7e1943a0b9515c62c1124ac579b8019e7e4361ec7f0a63a"
+    "sha256": "59baa416498ad3a133aa926c803da5e1bec64a3022d761bd742c7fbb6b82d0d4"
   },
   {
     "path": "xmos/patch_knox.py",
@@ -225,7 +373,7 @@
   },
   {
     "path": "xmos/patch_services.py",
-    "sha256": "432098da23d7cc6e4b988c5e5eff785f4199953e18d15c51d7f59cfbbbc6a044"
+    "sha256": "dd53ae8c1c8b1afc5dd5f4e8b54e21cf3dc3c39521253fdd69c0882d4dbdd7f9"
   },
   {
     "path": "xmos/patch_ssrm_warning.py",
@@ -237,6 +385,6 @@
   },
   {
     "path": "xmos/remap_aidl.py",
-    "sha256": "3fc44e35b96fc785acb7292443c2445463ca29d5f453bdedac1cb00f2dbf3f76"
+    "sha256": "2e580046aad3b9c7f0ad6587f95bce6ba0a2107af01f0595dab3eac7be51dc5d"
   }
 ]

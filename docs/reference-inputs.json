@@ -1,0 +1,59 @@
+{
+  "note": "Hashes of files present in the development workspace, not archive download checksums. The donor build identification comes from project records.",
+  "files": [
+    {
+      "id": "samsung-system",
+      "suggested_path": "local/inputs/samsung-system.img",
+      "bytes": 7304466432,
+      "sha256": "c19efbf529f44efd200f3099d87e80ebde6fe0b2d3475a76e4742a8cea89c08e"
+    },
+    {
+      "id": "samsung-system_ext",
+      "suggested_path": "local/inputs/samsung-system_ext.img",
+      "bytes": 176680960,
+      "sha256": "d5677af324cba00e97a382538609202086089313671612309c1e4b897d3bbd31"
+    },
+    {
+      "id": "samsung-product",
+      "suggested_path": "local/inputs/samsung-product.img",
+      "bytes": 1406119936,
+      "sha256": "8ac771e7fe9e63abbec826ba3b09c2d1869bd29661f6991179582b9639557a2d"
+    },
+    {
+      "id": "infinity-system",
+      "suggested_path": "local/inputs/infinity-system.img",
+      "bytes": 1330909184,
+      "sha256": "e760603d3131d6decc0c97f4149ec44fa1c918687c2a1f82b9afce53ab58848d"
+    },
+    {
+      "id": "infinity-system_ext",
+      "suggested_path": "local/inputs/infinity-system_ext.img",
+      "bytes": 1335713792,
+      "sha256": "fd7b3ecb03c1dbcdae61e2caf0e4c31dbd53abda3c4be02bddde9d7b6e7c6d0b"
+    },
+    {
+      "id": "infinity-vendor",
+      "suggested_path": "local/inputs/infinity-vendor.img",
+      "bytes": 1412317184,
+      "sha256": "db6b7c0e8f5a4555ffbab3285a70a0143b9a9249295de1d5a5a3ce8e6d0123f6"
+    },
+    {
+      "id": "runtime-services",
+      "suggested_path": "local/inputs/runtime-services.jar",
+      "bytes": 38705011,
+      "sha256": "ea17f11877dde4b93a8ec5060c63fe5619eb44e780ac99234769c5be49af5a26"
+    },
+    {
+      "id": "bluetooth-audio-xml",
+      "suggested_path": "local/inputs/bluetooth-audio-xml.xml",
+      "bytes": 27709,
+      "sha256": "dc52bdd2128eaa0cfcc2a6f85468705f48c14cef1b6ad48ec5a1ee2b79e16f44"
+    },
+    {
+      "id": "onyx-power-rro",
+      "suggested_path": "local/inputs/onyx-power-rro.apk",
+      "bytes": 12705,
+      "sha256": "5b2fe6193525de7397c35b066edf747a68e602d27fc3a54da025749d8a49bc2d"
+    }
+  ]
+}

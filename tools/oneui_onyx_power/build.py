@@ -6,7 +6,7 @@ src, out = map(lambda s: Path(s).resolve(), sys.argv[1:3])
 if hashlib.sha256(src.read_bytes()).hexdigest() != "a783cb829c2d6862b09d65d0f1e05e06f94c387650043212d37b5b3a1c684ee6":
     raise SystemExit("Unknown onyx Global overlay")
 module = Path(__file__).resolve().parent
-sdk = Path(os.environ["LOCALAPPDATA"]) / "Android/Sdk"
+sdk = Path(os.environ.get("ANDROID_HOME") or os.environ.get("ANDROID_SDK_ROOT") or (str(Path(os.environ["LOCALAPPDATA"]) / "Android/Sdk") if os.name == "nt" else str(Path.home() / "Android/Sdk")))
 tools = sdk / "build-tools/36.0.0"
 out.mkdir(parents=True, exist_ok=False)
 os.chdir(out)
@@ -19,6 +19,7 @@ Path("AndroidManifest.xml").write_text('''<manifest xmlns:android="http://schema
 <application android:hasCode="false"/>
 </manifest>''')
 def run(tool,*args):
+    tool = tool if os.name == "nt" else tool.removesuffix(".exe").removesuffix(".bat")
     subprocess.run([tools/tool,*args],check=True)
 run("aapt2.exe","compile","--dir","res","-o","res.zip")
 run("aapt2.exe","link","-I",sdk/"platforms/android-36/android.jar","--manifest","AndroidManifest.xml","-o","base.apk","res.zip")

@@ -15,6 +15,18 @@ jobs:
           PY
       - name: Shell syntax
         run: find tools -type f -name '*.sh' -print0 | xargs -0 -r -n1 bash -n
+      - name: Developer tool behavior
+        run: python3 -m unittest discover -s tests -v
+      - name: Source manifest
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          for entry in json.loads(Path("SOURCE_MANIFEST.json").read_text()):
+              path = Path(entry["path"])
+              assert path.is_file(), path
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"], path
+          PY
       - name: Exclude binary firmware
         run: |
           if git ls-files | grep -Ei '\.(img|apk|jar|dex|so|jks|keystore|key|pem)$'; then

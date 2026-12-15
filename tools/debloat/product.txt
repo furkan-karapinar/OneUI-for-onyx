@@ -1,0 +1,5 @@
+# Bir satira bir yol; imaj kokune gore (bu imajin icinde). Kullanici onayi: 2026-12-13.
+# Play Store'dan yeniden kurulabilir
+app/Gmail2
+app/Maps
+app/YouTube

@@ -385,8 +385,6 @@ on property:sys.usb.config=*
 on property:sys.usb.state=*
     write /data/xmlog/usb_state_${sys.usb.state} "${sys.usb.config:-?} adbd=${init.svc.adbd:-?} p=${persist.sys.usb.config:-?}"
 
-on property:sys.system_server.start_count=3
-    setprop sys.powerctl reboot,recovery
 RCEOF
         chmod 644 "$b/system/etc/init/xmlog.rc"; setfattr -n security.selinux -v u:object_r:system_file:s0 "$b/system/etc/init/xmlog.rc"
         echo "  TEŞHİS: xmlog (logcat -> /metadata/xmlog.txt)"
