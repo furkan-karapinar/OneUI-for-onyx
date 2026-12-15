@@ -1,0 +1,2 @@
+allow system_app vendor_sysfs_xm_power dir { search getattr }
+allow system_app vendor_sysfs_xm_power file { read open getattr }

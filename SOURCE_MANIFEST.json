@@ -1,5 +1,37 @@
 [
   {
+    "path": ".gitattributes",
+    "sha256": "494140b38779f0de3ad665d7bf71695a30ef7b581e3046a0b91e06a76262f97b"
+  },
+  {
+    "path": ".github/workflows/source-checks.yml",
+    "sha256": "b3948cb34d3a63b1e5bb58557fbfbdf1ed09a6597b70700cafcd134674f85cc9"
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "9fb72b849f48c75a49e803e689f64571f1ff80a5e6ee843dbfb29001248e68f7"
+  },
+  {
+    "path": "BUILD.md",
+    "sha256": "2d75b3e853cb475a968541f7dfd72f50d8c23e142c1a2a1791b1e93e1c2af5c2"
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "sha256": "002f8571d38446c6bba44c97532319ae237ff65eff515186539e7a70c5e4c3d2"
+  },
+  {
+    "path": "KNOWN_ISSUES.md",
+    "sha256": "e65c329add5c1a3e8b9bcfb6c50c75a46dc9bb0bebbf10bf4b9dd4da8ee71143"
+  },
+  {
+    "path": "LICENSE",
+    "sha256": "63a8a95adfb9613dd77fa347132c1a7a7242d8b59f695ab85801afc7f85a06cc"
+  },
+  {
+    "path": "README.md",
+    "sha256": "e648d275f3bfe08b8eacc66af602f911ea2dae7f53dcec31eb0ac75d2841720a"
+  },
+  {
     "path": "tools/image_output.sh",
     "sha256": "9cd1126220ecc4cf87c4aedd772e5455e97fc23fe049915e5e3426634594b1cd"
   },
@@ -32,6 +64,26 @@
     "sha256": "16f7505031c2d3ccc736b6e6d9c9a45cde52a7da81d64cc4a9f9dde00c0856f2"
   },
   {
+    "path": "tools/oneui_daily_permissions.xml",
+    "sha256": "965dd30f217419096e8a203fd9e11f43f242ccb380e57df946c9b980a9e9127f"
+  },
+  {
+    "path": "tools/oneui_daily_support/module.prop",
+    "sha256": "fd2789659baa68934e7d7f632652661f1d47bf9fee64ca86041509f5a80c08d7"
+  },
+  {
+    "path": "tools/oneui_daily_support/sepolicy.rule",
+    "sha256": "e3fe4e697fa19ce1924f1182d6fd9ad4080683bb14823836d1b0ae9cdeaa38ef"
+  },
+  {
+    "path": "tools/oneui_daily_support/service.sh",
+    "sha256": "458889cc3fc2ea948264ea71ccdc12c725d264d5f76522bd43a459575ffe811c"
+  },
+  {
+    "path": "tools/oneui_daily_support/skip_mount",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
     "path": "tools/oneui_dex_touchpad/module.prop",
     "sha256": "40a595a013473c1080c975000217bc326e052d97801facdf18e8236632cf0393"
   },
@@ -60,6 +112,10 @@
     "sha256": "5b65aae624585a5fecb0d4c31e6f0c929582762d900cccfc193f0399887456a5"
   },
   {
+    "path": "tools/oneui_onyx_retry/checksums",
+    "sha256": "4fb499f3bf75d548141ad0953590a538a2ede6ff4b9262ad97bb80a543040b60"
+  },
+  {
     "path": "tools/oneui_onyx_retry/module.prop",
     "sha256": "97e66886d007f08a5716f9876fce3fd8076e8275fc845dc6b99867ff9bee1cd6"
   },
@@ -70,6 +126,14 @@
   {
     "path": "tools/oneui_settings_battery/module.prop",
     "sha256": "6fa0f43429eb81bcfd23ae0377345f5a97ad1c732e1056ab44f719d34aff768c"
+  },
+  {
+    "path": "tools/oneui_settings_battery/sepolicy.rule",
+    "sha256": "e3fe4e697fa19ce1924f1182d6fd9ad4080683bb14823836d1b0ae9cdeaa38ef"
+  },
+  {
+    "path": "tools/package_daily_support.py",
+    "sha256": "f7a762b87e4d83b0df82e97064f577e27c47dcd17ce1e4d43db472b075f2d39b"
   },
   {
     "path": "tools/qesd_bridge_trial/module.prop",

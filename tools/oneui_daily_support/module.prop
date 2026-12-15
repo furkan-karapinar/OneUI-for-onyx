@@ -1,0 +1,6 @@
+id=oneui_daily_support
+name=One UI onyx daily candidate support
+version=1
+versionCode=1
+author=OneUI-for-onyx contributors
+description=Support module for the experimental image candidate. SIM readiness, virtual DeX touchpad and Samsung helper retry guard.
