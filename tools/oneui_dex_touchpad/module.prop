@@ -1,0 +1,6 @@
+id=oneui_dex_touchpad
+name=One UI DeX touchpad (onyx)
+version=1
+versionCode=1
+author=OneUI-InfinityX
+description=Creates the Samsung virtual touchpad after Android startup on the tested onyx InputReader.

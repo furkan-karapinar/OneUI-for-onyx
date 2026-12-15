@@ -1,0 +1,6 @@
+id=oneui_settings_battery
+name=One UI battery information
+version=1
+versionCode=1
+author=OneUI-InfinityX
+description=Read-only access to the onyx battery information exposed by sysfs

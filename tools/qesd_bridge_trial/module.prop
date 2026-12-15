@@ -1,0 +1,6 @@
+id=oneui_qesd_bridge_trial
+name=One UI Infinity X QESD bridge trial
+version=1
+versionCode=1
+author=OneUI-InfinityX
+description=One-boot diagnostic host of original Infinity X QESD implementation.

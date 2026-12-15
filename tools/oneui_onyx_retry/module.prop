@@ -1,0 +1,6 @@
+id=oneui_onyx_retry
+name=One UI onyx Samsung service retry guard
+version=1
+versionCode=1
+author=OneUI-InfinityX
+description=Stop only the three known Samsung helpers after repeated exits on onyx.

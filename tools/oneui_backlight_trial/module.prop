@@ -1,0 +1,6 @@
+id=oneui_backlight_trial
+name=One UI onyx HWC backlight trial
+version=1
+versionCode=1
+author=OneUI-InfinityX
+description=One-boot test of Xiaomi composer direct backlight path.

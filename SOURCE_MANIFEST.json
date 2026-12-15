@@ -1,0 +1,178 @@
+[
+  {
+    "path": "tools/image_output.sh",
+    "sha256": "9cd1126220ecc4cf87c4aedd772e5455e97fc23fe049915e5e3426634594b1cd"
+  },
+  {
+    "path": "tools/meta_check.py",
+    "sha256": "c912add42fc7cf03505d35024e07c6ec1fdcd15d56caa0f79258ffb31398a40d"
+  },
+  {
+    "path": "tools/oneui_active_stream_trial/module.prop",
+    "sha256": "479a5778e6461163d429de1b41885ee7627a9e22fbfd43efb47c3f6c9534a23c"
+  },
+  {
+    "path": "tools/oneui_active_stream_trial/post-fs-data.sh",
+    "sha256": "cba57571e26e3621fd4100f981036b589ce6573508df1907ac0ceb2e9211065b"
+  },
+  {
+    "path": "tools/oneui_active_stream_trial/service.sh",
+    "sha256": "70fcf5533e6204724a1c332c3f51439c0d8454ac0e536e61be1ad28122b4204c"
+  },
+  {
+    "path": "tools/oneui_backlight_trial/module.prop",
+    "sha256": "2eebf7e2008dd27b530ffc152756fc64af5a63f0b27d4726aca69b152d92b270"
+  },
+  {
+    "path": "tools/oneui_backlight_trial/post-fs-data.sh",
+    "sha256": "6fb4fb8d3926f0984445734bb38999634d790db9f561b9c65f08138399922ff6"
+  },
+  {
+    "path": "tools/oneui_backlight_trial/service.sh",
+    "sha256": "16f7505031c2d3ccc736b6e6d9c9a45cde52a7da81d64cc4a9f9dde00c0856f2"
+  },
+  {
+    "path": "tools/oneui_dex_touchpad/module.prop",
+    "sha256": "40a595a013473c1080c975000217bc326e052d97801facdf18e8236632cf0393"
+  },
+  {
+    "path": "tools/oneui_dex_touchpad/sec_touchpad.c",
+    "sha256": "087d9837bd8bc086c87872b60c0989130bea175a3fb004a7258f469b7a4a1961"
+  },
+  {
+    "path": "tools/oneui_dex_touchpad/service.sh",
+    "sha256": "7138369071c108ce57b6c0f81879afb46c94e4fa9f63f1fe851e2c44286e0943"
+  },
+  {
+    "path": "tools/oneui_onyx_power/build.py",
+    "sha256": "d4511d63afcc53f7afd19b69bf46f5df18f22bc09c313a59bf09d9750a2fc599"
+  },
+  {
+    "path": "tools/oneui_onyx_power/module.prop",
+    "sha256": "1673023c506df728d47d2ee0e3c676c3c31768bf06383f3032204a877afd3042"
+  },
+  {
+    "path": "tools/oneui_onyx_power/post-fs-data.sh",
+    "sha256": "0cf7180d1bc31bfbcd87743b6552ad7c42bf9ff8975b44d4b93557d7efade865"
+  },
+  {
+    "path": "tools/oneui_onyx_power/service.sh",
+    "sha256": "5b65aae624585a5fecb0d4c31e6f0c929582762d900cccfc193f0399887456a5"
+  },
+  {
+    "path": "tools/oneui_onyx_retry/module.prop",
+    "sha256": "97e66886d007f08a5716f9876fce3fd8076e8275fc845dc6b99867ff9bee1cd6"
+  },
+  {
+    "path": "tools/oneui_onyx_retry/service.sh",
+    "sha256": "30fdd02ad24d747eb5f96ef2aec8ac5623792453dbfacd4ec18a93abbe80bbca"
+  },
+  {
+    "path": "tools/oneui_settings_battery/module.prop",
+    "sha256": "6fa0f43429eb81bcfd23ae0377345f5a97ad1c732e1056ab44f719d34aff768c"
+  },
+  {
+    "path": "tools/qesd_bridge_trial/module.prop",
+    "sha256": "bba815592499617e343288878b99298746e5d0fb8adb56972510e24d8e55b2b9"
+  },
+  {
+    "path": "tools/qesd_bridge_trial/post-fs-data.sh",
+    "sha256": "630ff2bafc756de4b5630f4903407047c622dee08bbe6c16248469e727c91b28"
+  },
+  {
+    "path": "tools/qesd_bridge_trial/QesdBridge.java",
+    "sha256": "2d89d84f2bab347a5e8b2ac9fcfe99a87203cfed3adf8e6ee5cfc5af7fe45fe6"
+  },
+  {
+    "path": "tools/qesd_bridge_trial/run.sh",
+    "sha256": "86589ceb897dcb2e9961a621c9cc1acc374b639643f60104bb65426a6eec0b36"
+  },
+  {
+    "path": "tools/qesd_bridge_trial/service.sh",
+    "sha256": "42920a5a44ce88c20354f556ecd4b2df2e72d2552f7ebc60d96da16eaf82710a"
+  },
+  {
+    "path": "tools/repack.sh",
+    "sha256": "2deb4d6b73e4e7bb13ab5e910244a9df26b470e00e21f073baae088031804052"
+  },
+  {
+    "path": "tools/repack_all.sh",
+    "sha256": "276671c54969b894f9e3cc9a7cad82f7d5a43b17e3880044cc16ca16b507a5d1"
+  },
+  {
+    "path": "tools/rom_bake.sh",
+    "sha256": "ffac8e8095e7d2f869ddbb9dafc1befce4d7d3521c6ee702214c09523027a54f"
+  },
+  {
+    "path": "xmos/dextool.py",
+    "sha256": "79cb2e21d6ff8f9148c474b83064703bcac33639113484d0eb533f9947ea7e24"
+  },
+  {
+    "path": "xmos/oneui_extract.py",
+    "sha256": "e3d575c5c907119d1f526c822539e85c52c032d84e1eab9530f0d4ddead6a138"
+  },
+  {
+    "path": "xmos/patch_ac.py",
+    "sha256": "302ba126db52f816e626dceae1a9618a6e7fd1403f2d338a13410019f84fe580"
+  },
+  {
+    "path": "xmos/patch_audioflags.py",
+    "sha256": "e1c9c41ef953ca6711330179407f6365ff489a13e6fbd6386462391b90188e7b"
+  },
+  {
+    "path": "xmos/patch_brightness_clock.py",
+    "sha256": "52aa7539c05fe6dc91e9f30c398680d95ec42a579dfa032ab57ed31d2db8a462"
+  },
+  {
+    "path": "xmos/patch_callaudio.py",
+    "sha256": "af55b2b291b56fba9c001ec67664e13cb6e9d64f59e51577d60e810d06ddb277"
+  },
+  {
+    "path": "xmos/patch_camfeature.py",
+    "sha256": "b01fc490c3c646e9b607883d9199f42d6d7f0d025a636b78f810ee35ac64587e"
+  },
+  {
+    "path": "xmos/patch_edm.py",
+    "sha256": "a7049ae63677e61c3a63a0eea75cd56fb37002c70f1c22683163912e3efc5123"
+  },
+  {
+    "path": "xmos/patch_format24.py",
+    "sha256": "7b3f6bebfb305ede1a4f3ee1e2e054f6a66c1044796d2e4f90c816f7ee44f7be"
+  },
+  {
+    "path": "xmos/patch_framework.py",
+    "sha256": "58d9c89547bdeea3a7e1943a0b9515c62c1124ac579b8019e7e4361ec7f0a63a"
+  },
+  {
+    "path": "xmos/patch_knox.py",
+    "sha256": "2a5e6f8e651109bf7edf4d6c91e43bd92d0c27a6f606f35e6a2b951c9b665f26"
+  },
+  {
+    "path": "xmos/patch_nfc_startup_trial.py",
+    "sha256": "9ed8bb468da342fa2a35b3b3c92ef5e2e31d1f2e4fe02ad35b918fcbad6ed1ba"
+  },
+  {
+    "path": "xmos/patch_qtidata.py",
+    "sha256": "0a0d9b0b7833883cc48094fbb0a1cb1c1d72759f20f34b7769e34f68a556b69d"
+  },
+  {
+    "path": "xmos/patch_semims.py",
+    "sha256": "263f1281244138e13905f8fc31152a92c164acca40521d08c6e342c5fc093a10"
+  },
+  {
+    "path": "xmos/patch_services.py",
+    "sha256": "432098da23d7cc6e4b988c5e5eff785f4199953e18d15c51d7f59cfbbbc6a044"
+  },
+  {
+    "path": "xmos/patch_ssrm_warning.py",
+    "sha256": "4eaa32a7cddf6d81e65c70371b40efcabbc78d0b698faef33a5ddf8bc571819e"
+  },
+  {
+    "path": "xmos/patch_telephony.py",
+    "sha256": "1f645e2d7968f74779c1db9535cee5e79b68ef19f58536993e68b0b923d21497"
+  },
+  {
+    "path": "xmos/remap_aidl.py",
+    "sha256": "3fc44e35b96fc785acb7292443c2445463ca29d5f453bdedac1cb00f2dbf3f76"
+  }
+]

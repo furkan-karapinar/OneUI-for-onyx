@@ -1,0 +1,23 @@
+name: Source checks
+on: [push, pull_request]
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python syntax
+        run: |
+          python3 - <<'PY'
+          import ast
+          from pathlib import Path
+          for path in Path(".").rglob("*.py"):
+              ast.parse(path.read_text(), filename=str(path))
+          PY
+      - name: Shell syntax
+        run: find tools -type f -name '*.sh' -print0 | xargs -0 -r -n1 bash -n
+      - name: Exclude binary firmware
+        run: |
+          if git ls-files | grep -Ei '\.(img|apk|jar|dex|so|jks|keystore|key|pem)$'; then
+            echo "Binary firmware or key material must not be committed"
+            exit 1
+          fi
